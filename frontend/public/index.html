@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>赣州银行 · 一键尽调｜Every layer tells a story</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=shield1" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=shield1" />
+  <link rel="shortcut icon" href="/favicon.ico?v=shield1" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=shield1" />
+  <link rel="preload" as="image" href="/bg-1-4k.jpg" />
+  <link rel="modulepreload" href="/js/api.js?v=20261204d" />
+  <link rel="modulepreload" href="/js/template-renderer.js?v=20261204d" />
+  <link rel="stylesheet" href="/styles.css?v=20261204d" />
+</head>
+<body>
+  <!-- ==================== FIXED GLASSMORPHIC NAVIGATION (z-100) ==================== -->
+  <nav class="ds-fixed-nav" id="fixedNav">
+    <a class="ds-wordmark" href="#hero" id="brandHome">
+      <img src="/icon-apple-shield.png?v=shield1" alt="" class="ds-brand-icon" width="28" height="28" />
+      <span class="font-playfair">ganzhou</span>
+      <span class="ds-wordmark-cn">一键尽调</span>
+    </a>
+
+    <div class="ds-center-pill">
+      <button type="button" class="ds-nav-item active" data-nav="hero">首页</button>
+      <button type="button" class="ds-nav-item" data-step="1">01 基本信息</button>
+      <button type="button" class="ds-nav-item" data-step="2">02 资料上传</button>
+      <button type="button" class="ds-nav-item locked" data-step="3" id="navStep3">03 报告审稿</button>
+      <button type="button" class="ds-nav-item locked" data-step="4" id="navStep4">04 导出报告</button>
+    </div>
+
+    <div class="ds-right-controls">
+      <button type="button" class="ds-nav-glass-btn mono ds-backend-pill" id="backendStatusPill" title="点击重新检测尽调后端连接状态">
+        ● 连接尽调引擎…
+      </button>
+      <button type="button" class="ds-nav-glass-btn" id="btnDrawerOpen">
+        最近档案 <span class="ds-nav-count mono" id="dossierCount">0</span>
+      </button>
+    </div>
+
+    <button type="button" class="ds-hamburger" id="btnMobileMenu" aria-label="Toggle menu" aria-expanded="false">
+      <span class="bar top"></span>
+      <span class="bar mid"></span>
+      <span class="bar bot"></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="ds-mobile-overlay" id="mobileOverlay" aria-hidden="true">
+    <div class="ds-mobile-backdrop" id="mobileBackdrop"></div>
+    <div class="ds-mobile-content">
+      <button type="button" class="ds-mobile-link" data-nav="hero">首页</button>
+      <button type="button" class="ds-mobile-link" data-step="1">01 基本信息</button>
+      <button type="button" class="ds-mobile-link" data-step="2">02 资料上传</button>
+      <button type="button" class="ds-mobile-link" data-step="3">03 报告审稿</button>
+      <button type="button" class="ds-mobile-link" data-step="4">04 导出报告</button>
+      <button type="button" class="ds-mobile-link" id="btnMobileDrawer">最近尽调档案</button>
+      <button type="button" class="ds-lime-cta" id="btnMobileStart">开始建立客户档案</button>
+    </div>
+  </div>
+
+  <!-- ==================== 4K SPOTLIGHT REVEAL HERO (100dvh) ==================== -->
+  <section class="ds-hero" id="hero">
+    <div class="ds-bg-base hero-zoom" id="heroBaseImg"></div>
+    <div class="ds-bg-reveal hero-zoom" id="heroRevealImg"></div>
+    <canvas id="spotlightCanvas" class="hidden-canvas" aria-hidden="true"></canvas>
+    <div class="ds-hero-scrim" aria-hidden="true"></div>
+
+    <div class="ds-hero-top">
+      <h1 class="ds-hero-heading">
+        <span class="line-1 font-playfair hero-anim hero-reveal" style="animation-delay: 0.25s">Every layer</span>
+        <span class="line-2 hero-anim hero-reveal" style="animation-delay: 0.42s">tells a story.</span>
+        <span class="line-cn hero-anim hero-fade" style="animation-delay: 0.58s">层层核验原始材料，如实还原企业授信依据。</span>
+      </h1>
+
+      <p class="ds-hero-top-right hero-anim hero-fade" style="animation-delay: 0.70s">
+        从建立客户档案、上传多源资料解析，到逐项核对原文证据与生成双版本报告——每一步只呈现有据可查的真实信息。
+      </p>
+    </div>
+
+    <div class="ds-hero-bottom-right hero-anim hero-fade" style="animation-delay: 0.85s">
+      <p>
+        赣州银行 · 一键尽调辅助客户经理将繁杂证照、财报、流水与征信转化为带原文溯源的调查报告。
+      </p>
+    </div>
+    <a href="#workbenchSection" class="ds-lime-cta ds-hero-start" id="btnStartUncovering">开始建立客户档案</a>
+
+    <button type="button" class="ds-scroll-hint hero-anim hero-fade" id="btnScrollHint" style="animation-delay: 1s">
+      <span class="ds-scroll-circle">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m6 9 6 6 6-6"/>
+        </svg>
+      </span>
+      <span>向下进入四步尽调工作台</span>
+    </button>
+
+    <div class="ds-hero-year hero-anim hero-fade" style="animation-delay: 1s">20-26</div>
+  </section>
+
+  <!-- ==================== 4-STEP REALISTIC PROGRESSIVE WORKBENCH ==================== -->
+  <section class="wb-section" id="workbenchSection">
+    <div class="wb-container">
+      <!-- Workbench Header + 4-Step Gated Track -->
+      <div class="wb-header">
+        <div>
+          <div class="wb-kicker mono" id="globalProgressKicker">STAGE PROGRESS · 0% 等待建立客户档案</div>
+          <h2 class="wb-title">
+            <span class="font-playfair">Uncover</span> 智能尽调工作台
+          </h2>
+        </div>
+
+        <div class="wb-step-track" role="tablist" aria-label="尽调步骤">
+          <button type="button" class="wb-step-btn active" data-step="1">
+            <span class="mono step-dot">01</span>
+            <div><strong>基本信息</strong><small>建立客户档案 (5%)</small></div>
+          </button>
+          <button type="button" class="wb-step-btn" data-step="2" id="trackStep2">
+            <span class="mono step-dot">02</span>
+            <div><strong>资料上传</strong><small>解析与核验 (→75%)</small></div>
+          </button>
+          <button type="button" class="wb-step-btn locked" data-step="3" id="trackStep3">
+            <span class="mono step-dot">03</span>
+            <div><strong>报告审稿</strong><small>原文溯源与修订</small></div>
+          </button>
+          <button type="button" class="wb-step-btn locked" data-step="4" id="trackStep4">
+            <span class="mono step-dot">04</span>
+            <div><strong>导出报告</strong><small>双版本压缩包</small></div>
+          </button>
+        </div>
+      </div>
+
+      <div class="wb-dossier-context hidden" id="activeDossierContext" aria-label="当前尽调档案">
+        <div class="wb-context-name-group">
+          <span class="wb-context-dot" aria-hidden="true"></span>
+          <span class="wb-context-label">当前尽调档案</span>
+          <strong class="wb-context-name" id="contextCompany"></strong>
+        </div>
+        <div class="wb-context-details">
+          <span class="wb-context-detail"><span>申请金额</span><strong class="mono" id="contextAmount"></strong></span>
+          <span class="wb-context-detail"><span>贷款类型</span><strong id="contextLoanType"></strong></span>
+          <span class="wb-context-detail"><span>模板档位</span><strong id="contextTemplate"></strong></span>
+        </div>
+        <div class="wb-context-actions">
+          <span class="wb-context-id mono" id="contextTaskId"></span>
+          <button type="button" class="wb-context-switch" id="btnContextSwitch" aria-controls="dossierDrawer">切换档案</button>
+        </div>
+      </div>
+
+      <!-- ==================== STEP 01: 基本信息（真实零剧透立档页） ==================== -->
+      <div class="wb-panel active" id="stage-1" data-stage="1">
+        <div class="wb-grid-2">
+          <!-- Left: Clean Dossier Creation Form -->
+          <div class="wb-card">
+            <div class="wb-card-head">
+              <div>
+                <span class="wb-kicker mono">STEP 01 · BASIC INFORMATION</span>
+                <h3>建立客户档案</h3>
+              </div>
+            </div>
+
+            <form class="wb-form" id="step1Form">
+              <div class="wb-field">
+                <div class="wb-label-row">
+                  <label for="companyInput">客户名称</label>
+                  <span class="wb-req">必填</span>
+                </div>
+                <input
+                  id="companyInput"
+                  type="text"
+                  class="wb-input"
+                  placeholder="请输入企业全称（至少 2 个字符）"
+                  maxlength="100"
+                  autocomplete="off"
+                />
+              </div>
+
+              <div class="wb-field">
+                <div class="wb-label-row">
+                  <label for="amountInput">申请金额</label>
+                  <span class="wb-note mono">大于 0，最高 1,000 万元（自动匹配三档调查表模板）</span>
+                </div>
+                <div class="wb-amount-row">
+                  <div class="wb-unit-box">
+                    <input
+                      id="amountInput"
+                      type="number"
+                      class="wb-input mono big"
+                      min="0.01"
+                      max="1000"
+                      step="0.01"
+                      placeholder="0.00"
+                    />
+                    <span class="wb-unit">万元</span>
+                  </div>
+                  <div class="wb-presets">
+                    <button type="button" class="wb-preset" data-amt="150">150万</button>
+                    <button type="button" class="wb-preset" data-amt="500">500万</button>
+                    <button type="button" class="wb-preset" data-amt="800">800万</button>
+                  </div>
+                </div>
+                <input id="amountRange" type="range" class="wb-slider" min="10" max="1000" step="10" value="500" />
+              </div>
+
+              <div class="wb-field">
+                <div class="wb-label-row">
+                  <label>贷款类型</label>
+                  <span class="wb-note" id="loanRequirementHint">请选择本次授信业务品种</span>
+                </div>
+                <div class="wb-loan-grid">
+                  <button type="button" class="wb-loan-card" data-loan="普惠小微流动资金贷款" data-hint="适用普惠小微调查表模板 · 支持自动生成报告">
+                    <span class="mono tag">支持生成</span>
+                    <strong>普惠小微流动资金贷款</strong>
+                    <p>适用于小微企业日常生产经营周转授信</p>
+                  </button>
+                  <button type="button" class="wb-loan-card" data-loan="流动资金贷款" data-hint="适用一般对公流动资金调查表模板 · 支持自动生成报告">
+                    <span class="mono tag">支持生成</span>
+                    <strong>流动资金贷款</strong>
+                    <p>适用于大中型对公客户营运资金周转授信</p>
+                  </button>
+                  <button type="button" class="wb-loan-card" data-loan="固定资产贷款" data-hint="当前系统固定资产贷款暂不支持生成报告">
+                    <span class="mono tag muted-tag">暂未开放</span>
+                    <strong>固定资产贷款</strong>
+                    <p>项目建设及固定资产购置（当前暂不支持生成报告）</p>
+                  </button>
+                </div>
+              </div>
+
+              <div class="wb-alert hidden" id="step1Alert" role="alert"></div>
+
+              <button type="submit" class="ds-lime-cta full" id="btnNextToUpload">
+                下一步：上传尽调资料 →
+              </button>
+            </form>
+          </div>
+
+          <!-- Right: Honest Live Dossier Cover Card + Recent Historical Dossiers -->
+          <div class="wb-right-stack">
+            <!-- Moss-Art Live Dossier Blueprint (Strictly echoes user inputs + deterministic template rules ONLY!) -->
+            <figure class="wb-portrait-card" aria-label="客户档案实时预览">
+              <div class="wb-portrait-bg"></div>
+              <div class="wb-portrait-body">
+                <div class="wb-portrait-top">
+                  <span class="mono">赣州银行 · 授信尽调档案封面</span>
+                  <span class="wb-grade-badge mono" id="dossierSealBadge">待填写立档</span>
+                </div>
+
+                <div class="wb-portrait-mid">
+                  <div class="wb-dossier-caption">客户名称（仅回显已填立档信息，财务与征信待上传后识别）</div>
+                  <h3 id="previewCompanyName" class="is-placeholder">待填写企业全称</h3>
+                  <p id="previewTemplateTier">输入申请金额与贷款类型后，自动匹配对应档位 Word 调查表模板</p>
+                </div>
+
+                <div class="wb-portrait-stats">
+                  <div>
+                    <span>申请授信金额</span>
+                    <strong class="mono" id="previewAmount">— 万元</strong>
+                  </div>
+                  <div>
+                    <span>贷款业务品种</span>
+                    <strong id="previewLoanType">待选择</strong>
+                  </div>
+                  <div>
+                    <span>材料接收上限</span>
+                    <strong class="mono" id="previewMaxFiles">最多 50 份</strong>
+                  </div>
+                  <div>
+                    <span>财务与征信指标</span>
+                    <strong class="mono muted-light">待传材解析后生成</strong>
+                  </div>
+                </div>
+              </div>
+            </figure>
+
+            <!-- Real Useful Companion Card: Recent Historical Dossiers -->
+            <div class="wb-card compact">
+              <div class="wb-recent-head">
+                <div>
+                  <span class="wb-kicker mono">RECENT DOSSIERS · 最近尽调档案</span>
+                  <h4>直接接续已有档案（可直接查看第3步审稿 / 第4步导出）</h4>
+                </div>
+              </div>
+              <div class="wb-inline-history" id="inlineHistoryList"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== STEP 02: 资料上传与后台解析（5% → 75% 封顶） ==================== -->
+      <div class="wb-panel" id="stage-2" data-stage="2">
+        <div class="wb-panel-bar">
+          <div>
+            <span class="wb-kicker mono">STEP 02 · UPLOAD &amp; ASYNC EXTRACTION</span>
+            <h3>上传尽调资料</h3>
+            <p class="wb-sub-desc" id="step2SubDesc">上传同一客户的材料，系统自动分类识别并回填调查报告表格（未人工确认前总进度最高为 75%）。</p>
+          </div>
+          <div class="wb-bar-actions">
+            <button type="button" class="wb-outline-btn" id="btnBackStep1">← 返回修改建档</button>
+            <button type="button" class="ds-lime-cta sm" id="btnSubmitMaterials" disabled>上传并开始处理</button>
+            <button type="button" class="wb-dark-btn" id="btnGoStep3" disabled>等待资料识别完成</button>
+          </div>
+        </div>
+
+        <div class="wb-upload-split">
+          <!-- Left: Dropzone + Pending Confirmation Queue + Real 7-Stage Weighted Tracker -->
+          <div class="wb-left-stack">
+            <div class="wb-card compact">
+              <label class="wb-dropzone" id="fileDropzone" for="hiddenFileInput">
+                <input type="file" id="hiddenFileInput" multiple accept=".pdf,.doc,.docx,.wps,.rtf,.odt,.xlsx,.xls,.csv,.ppt,.pptx,.txt,.md,.png,.jpg,.jpeg,.webp,.tif,.tiff,.bmp" class="sr-only" />
+                <span class="wb-drop-circle">↑</span>
+                <strong>拖入文件，或点击上传</strong>
+                <small>文档、表格、演示文稿、图片、文本 · 单次最多 <span id="dropMaxFiles">50</span> 份 · 材料类型自动识别</small>
+              </label>
+
+              <!-- Pending / Active File Queue -->
+              <div class="wb-pending-box" id="pendingQueueBox">
+                <div class="wb-pending-head">
+                  <div class="wb-pending-heading">
+                    <strong id="queueTitleText">待提交材料清单（0 份）</strong>
+                    <button type="button" class="wb-review-pill is-amber hidden" id="queueAmberBtn">待核 0</button>
+                    <button type="button" class="wb-review-pill is-failed hidden" id="queueFailedBtn">异常 0</button>
+                  </div>
+                  <span class="mono wb-eta-text" id="etaStatusText">添加材料后点击「上传并开始处理」</span>
+                </div>
+                <div class="wb-file-list" id="step2FileList">
+                  <div class="wb-empty-hint">尚未添加材料。请拖入或点击上方区域上传客户尽调原件。</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Real 7-Stage Weighted Progress Tracker (Exact weights from material-api.ts) -->
+            <div class="wb-card compact">
+              <div class="wb-pipe-top">
+                <div>
+                  <span class="wb-kicker mono">SERVER STAGE WEIGHTS · 服务端真实阶段权重</span>
+                  <h4 style="margin:3px 0 0;font-size:15px;" id="capReasonLabel">当前阶段：客户与申请信息已建档（上限 75% 待人工确认）</h4>
+                </div>
+                <strong class="mono wb-big-pct" id="pipelinePct">5%</strong>
+              </div>
+              <div class="wb-pipe-track"><div class="wb-pipe-fill" id="pipelineBarFill" style="width: 5%"></div></div>
+              <div class="wb-7stages" id="sevenStageList">
+                <div class="st-row done" data-scode="BASIC_INFO"><span>01 基本信息</span><em class="mono">5%</em></div>
+                <div class="st-row" data-scode="UPLOAD_PRECHECK"><span>02 资料上传</span><em class="mono">5%</em></div>
+                <div class="st-row" data-scode="PARSING"><span>03 文档解析</span><em class="mono">35%</em></div>
+                <div class="st-row" data-scode="EXTRACTION_VALIDATION"><span>04 抽取与核验</span><em class="mono">30%</em></div>
+                <div class="st-row" data-scode="CONFIRMATION"><span>05 报告审稿</span><em class="mono">5%</em></div>
+                <div class="st-row" data-scode="REPORT_GENERATION"><span>06 报告生成</span><em class="mono">17%</em></div>
+                <div class="st-row" data-scode="FINALIZE"><span>07 保存报告</span><em class="mono">3%</em></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Clean Structured Single-File Extraction Inspector (No overlapping spotlight!) -->
+          <div class="wb-spotlight-stage" id="docSpotlightStage">
+            <div class="wb-spot-bar">
+              <div class="wb-spot-left">
+                <span class="wb-spot-badge mono">单文件识别明细</span>
+                <strong id="spotDocName">点击左侧文件查看识别明细</strong>
+              </div>
+              <span class="wb-spot-conf mono" id="matDetailConf">尚未开始解析</span>
+            </div>
+
+            <!-- Empty Honest State Before Extraction -->
+            <div class="wb-spot-locked" id="spotLockedState">
+              <div class="wb-locked-inner">
+                <span class="mono locked-tag">等待材料完成识别</span>
+                <h4>点击左侧材料即可查看结构化提取明细</h4>
+                <p>材料解析完成后，点击左侧任意「已识别」或「识别失败」材料，此处将以清晰表格展示该文件提取出的全部字段、页码及失败原因说明。</p>
+              </div>
+            </div>
+
+            <!-- Clean Structured Table Inspector -->
+            <div class="wb-file-inspector hidden" id="docInspectorView">
+              <div class="wb-finsp-toolbar">
+                <div class="wb-finsp-tags">
+                  <span class="wb-finsp-type" id="rawDocStamp">材料类型</span>
+                  <span class="mono wb-finsp-meta" id="matRouteSummary"></span>
+                </div>
+                <button type="button" class="wb-finsp-modal-btn mono hidden" id="spotInclusionBtn"></button>
+                <button type="button" class="wb-finsp-modal-btn mono hidden" id="spotOriginalLink">⤢ 弹窗查看原件</button>
+              </div>
+              <div class="wb-finsp-warn hidden" id="spotWarnBanner"></div>
+              <div class="wb-finsp-table-wrap" id="spotTableWrap">
+                <table class="wb-finsp-table">
+                  <thead>
+                    <tr>
+                      <th style="width:28%">提取字段</th>
+                      <th style="width:40%">识别提取值</th>
+                      <th style="width:32%">页码与原文核验</th>
+                    </tr>
+                  </thead>
+                  <tbody id="fileExtractedRows"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== STEP 03: 报告审稿与编辑（75% 信息确认阶段） ==================== -->
+      <div class="wb-panel" id="stage-3" data-stage="3">
+        <!-- Dossier Context Header -->
+        <div class="wb-panel-bar">
+          <div>
+            <span class="wb-kicker mono">STEP 03 · REPORT TABLE REVIEW &amp; PROVENANCE (75% 草稿已就绪)</span>
+            <h3 id="reviewReportTitle">报告审稿与溯源</h3>
+            <p class="wb-sub-desc" id="saveStatusBanner">报告已包含基于当前资料规则计算的初步授信建议；修改任意字段后 1.2 秒自动合并保存并重算财务比率与建议。</p>
+          </div>
+          <div class="wb-bar-actions">
+            <button type="button" class="wb-outline-btn" id="btnBackStep2">← 返回补充资料</button>
+            <button type="button" class="wb-outline-btn" id="btnTopExternalQuery" disabled>外数核验</button>
+            <button type="button" class="ds-lime-cta sm" id="btnConfirmGenerate">确认并生成 Word 报告 →</button>
+          </div>
+        </div>
+
+        <!-- Read-Only Dynamic "八、初步授信审查建议" Card (Mirrors real rule engine!) -->
+        <div class="wb-assessment-card" id="creditAssessmentCard">
+          <div class="wb-assess-top">
+            <div class="wb-assess-title-group">
+              <span class="mono wb-kicker">AI CREDIT ASSESSMENT · 八、初步授信审查建议（智能辅助参考）</span>
+              <div class="wb-assess-headline-row">
+                <span class="wb-assess-badge pass" id="assessStatusBadge">可继续开展授信审查</span>
+                <span class="mono wb-assess-ratios" id="assessRatiosText"></span>
+              </div>
+            </div>
+            <div class="wb-assess-actions"><span class="mono wb-assess-time" id="assessUpdatedTime">刚刚更新</span>
+              <span class="mono wb-assess-mode" id="assessModeTag">规则基线</span>
+              <button type="button" class="wb-assess-reassess-btn" id="btnReassessCredit" title="基于当前最新已纳入材料与修改后数据，调用大模型重新综合评估">⟳ 重新智能评估</button>
+            </div>
+          </div>
+          <div class="wb-assess-industry hidden" id="assessIndustryLine"></div>
+          <p class="wb-assess-body" id="assessBodyText"></p>
+          <div class="wb-assess-tags" id="assessFlagsRow"></div>
+        </div>
+
+        <!-- Status Filter Pills + Mapping Receipt + Field Search -->
+        <div class="wb-toolbar-row">
+          <div class="wb-filter-pills">
+            <button type="button" class="wb-fpill active" data-filter="all">全部字段 <strong class="mono" id="cntAll">15</strong></button>
+            <button type="button" class="wb-fpill" data-filter="filled">已有信息 <strong class="mono ok" id="cntFilled">12</strong></button>
+            <button type="button" class="wb-fpill" data-filter="conflict">有冲突 <strong class="mono warn" id="cntConflict">1</strong></button>
+            <button type="button" class="wb-fpill" data-filter="alert">需复核 <strong class="mono amber" id="cntAlert">0</strong></button>
+            <button type="button" class="wb-fpill" data-filter="manual_entry">客户经理手工录入 <strong class="mono manual-count" id="cntManualEntry">0</strong></button>
+            <button type="button" class="wb-fpill" data-filter="missing">待补充 <strong class="mono amber" id="cntMissing">2</strong></button>
+            <button type="button" class="wb-fpill wb-fpill-optional" data-filter="optional_empty">无发生额/预留行 <strong class="mono" id="cntOptionalEmpty">0</strong></button>
+          </div>
+          <div class="wb-search-wrap">
+            <span class="mono wb-receipt-note" id="mappingReceiptNote">映射回执：44 个候选字段 → 13/15 模板栏位</span>
+            <input type="search" id="fieldSearchInput" class="wb-search-input" placeholder="搜索报告字段或数值…" />
+          </div>
+        </div>
+
+        <!-- Main Split: Paper Survey Report Table (Left) + Multi-Source Verbatim Provenance Inspector (Right) -->
+        <div class="wb-review-split">
+          <div class="wb-paper-sheet">
+            <div class="wb-paper-header">
+              <div class="wb-paper-title" id="paperDocTitle">赣州银行普惠小微流动资金贷款尽职调查表</div>
+              <div class="wb-paper-meta" id="paperDocMeta">待加载客户尽调档案</div>
+            </div>
+
+            <div id="reportTablesContainer"></div>
+
+            <!-- Clean Collapsible Diligence & External Data Sections (Mirrors MaterialReview.tsx) -->
+            <div class="wb-disclosures">
+              <details class="wb-details">
+                <summary>材料完备度核查清单（未上传、待确认与已有证据分列）</summary>
+                <div class="wb-details-body" id="diligenceReqList"></div>
+              </details>
+
+              <details class="wb-details" open>
+                <summary>外部信息查询与防重计费保护 · <span class="mono" id="externalMode">本地未启用真实外数查询</span></summary>
+                <div class="wb-details-body">
+                  <p class="wb-quiet-p">企业工商、股权、上下游及企业征信在内网环境按授权查询；同一尽调档案自动复用已取得结果，在线修改报告字段、重算授信建议及导出 Word 均<strong>不会重新发起收费查询</strong>。</p>
+                  <div id="externalResults"></div><button type="button" class="wb-outline-btn sm" id="externalRetry" disabled>重新核验外数（防重保护）</button>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <!-- Right Sticky Provenance & Field Action Panel -->
+          <aside class="wb-ev-card" id="evidenceInspector">
+            <div class="wb-queue-bar" id="evQueueBar">
+              <select id="evQueueSelect" class="wb-source-select" aria-label="选择审稿队列"></select>
+              <span id="evQueueProgress" aria-live="polite"></span>
+              <button type="button" id="btnPrevQueue" title="上一项（Alt + ←）">← 上一个</button>
+              <button type="button" id="btnNextQueue" title="下一项 / 跳过（Alt + →）；保存并下一项（⌘/Ctrl + Enter）">下一项 →</button>
+              <button type="button" id="btnBackTopQueue" title="回到审稿顶部">↑ 顶部</button>
+            </div>
+            <div class="wb-ev-head">
+              <span class="mono ev-kicker">FIELD EVIDENCE · 原件依据与在线复核</span>
+              <span class="wb-ev-badge" id="evStatusBadge">有冲突</span>
+            </div>
+            <h4 id="evFieldTitle">2025年度营业收入（万元）</h4>
+
+            <!-- Field-level source verification alerts surfaced directly in Step 03 -->
+            <div class="wb-ev-alerts hidden" id="evReviewAlertsBox"></div>
+
+            <!-- Top Quick Dropdown + One-Click Adopt (No need to scroll whole page!) -->
+            <div class="wb-quick-adopt-bar hidden" id="evQuickAdoptBar">
+              <select id="evSourceSelect" class="wb-source-select" aria-label="下拉选择候选来源值"></select>
+              <button type="button" class="ds-lime-cta sm" id="btnQuickAdoptTop">✓ 采纳此值</button>
+            </div>
+
+            <!-- Multi-Source Switcher Tabs (Critical for conflict comparison!) -->
+            <div class="wb-source-tabs" id="evSourceTabs"></div>
+
+            <div class="wb-ev-sheet">
+              <div class="wb-ev-meta">
+                <span id="evSourceDoc">2025年度财务审计报告</span>
+                <span class="mono" id="evSourcePage">第 6 页 · 利润表</span>
+              </div>
+              <div class="wb-ev-quote" id="evQuoteText"></div>
+            </div>
+
+            <div class="wb-ev-conflict hidden" id="evConflictBox">
+              <strong id="evConflictTitle">ℹ 待补充说明</strong>
+              <p id="evConflictDesc"></p>
+            </div>
+
+            <div class="wb-ev-edit-block">
+              <label for="evEditInput" class="wb-ev-label">报告采用值（编辑后 1.2s 自动保存并重算财务指标与授信建议）</label>
+              <textarea id="evEditInput" class="wb-textarea" rows="2" placeholder="输入核实后的采用内容…"></textarea>
+              <div class="wb-ev-btns">
+                <button type="button" class="ds-lime-cta sm" id="btnAdoptCurrentSource">采用当前来源值</button>
+                <button type="button" class="wb-dark-ghost sm hidden" id="btnPrevQueueField" title="上一项（Alt + ←）">← 上一项</button>
+                <button type="button" class="wb-dark-ghost sm hidden" id="btnNextQueueField" title="下一项 / 跳过（Alt + →）；保存并下一项（⌘/Ctrl + Enter）">下一项 →</button>
+                <button type="button" class="wb-dark-ghost sm" id="btnTargetedUpload">+ 针对此项补传材料</button>
+                <input type="file" id="targetedFileInput" hidden multiple />
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- ==================== STEP 04: 导出尽调报告 ==================== -->
+      <div class="wb-panel" id="stage-4" data-stage="4">
+        <div class="wb-export-split">
+          <div class="wb-folio-stage">
+            <div class="wb-folio-card" id="report3dCard">
+              <div class="wb-folio-bg"></div>
+              <div class="wb-folio-content">
+                <div class="wb-folio-top mono">
+                  <span>GANZHOU BANK · REPORT ARCHIVE</span>
+                  <span class="wb-folio-seal" id="exportVersionBadge">报告状态待确认</span>
+                </div>
+                <div class="wb-folio-mid">
+                  <div class="font-playfair folio-sub" id="exportStatusLabel">报告状态待确认</div>
+                  <h3 id="exportCompanyName">待加载客户尽调档案</h3>
+                  <p id="exportLoanSummary">普惠小微流动资金贷款 · 申请 500 万元</p>
+                </div>
+                <div class="wb-folio-metrics">
+                  <div><span>来源说明</span><strong class="mono" id="exportProvCount">14 条</strong></div>
+                  <div><span>已归档原件</span><strong class="mono" id="exportFileCount">6 份</strong></div>
+                  <div><span>复核状态</span><strong class="mono">待客户经理签章</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="wb-card">
+            <span class="wb-kicker mono">STEP 04 · DUAL-EDITION WORD EXPORT</span>
+            <h3 style="margin:6px 0 10px;font-size:26px;">尽调报告已生成</h3>
+            <p class="wb-export-lead">
+              按已核对的材料证据与三档模板规则生成两份同名报告文档：<strong>业务审定版</strong>仅保留纯净正文，无来源跳转和系统提示；<strong>溯源核对版</strong>保留全部来源定位说明，供审查核对。修改报告再次确认会生成新版本，历史版本自动保留。
+            </p>
+
+            <!-- Real Content-Length Download Byte Progress Bar -->
+            <div class="wb-dl-progress hidden" id="downloadProgressBox">
+              <div class="wb-dl-row">
+                <span id="downloadProgressText">正在接收报告字节…</span>
+                <strong class="mono" id="downloadProgressPct">100%</strong>
+              </div>
+              <div class="wb-pipe-track"><div class="wb-pipe-fill" id="downloadProgressBar" style="width:0%"></div></div>
+            </div>
+
+            <div class="wb-export-btns">
+              <button type="button" class="ds-lime-cta full" id="btnExportProvenance">
+                ↓ 下载溯源核对版 Word 报告（含来源页码与跳转）
+              </button>
+              <button type="button" class="wb-dark-btn full" id="btnExportClean">
+                ↓ 下载纯净业务版 Word 报告（无系统提示）
+              </button>
+              <button type="button" class="wb-outline-btn full" id="btnExportBundle">
+                ↓ 下载双版本报告 + 全部原始资料归档包（.zip）
+              </button>
+              <div class="wb-export-row2">
+                <button type="button" class="wb-outline-btn full" id="btnExportJson">导出证据快照与复核记录（.json）</button>
+                <button type="button" class="wb-outline-btn full" id="btnBackToReview">返回编辑报告（将生成新版）</button>
+              </div>
+            </div>
+
+            <div class="wb-reset-row">
+              <button type="button" class="wb-text-reset" id="btnStartNewDossier">↺ 建立新的客户档案（清空当前会话）</button>
+            </div>
+            <p class="wb-legal">报告由智能辅助生成，须经客户经理审核。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compact Operation Event Rail (Mirrors Console Rail in original page.tsx) -->
+      <div class="wb-event-rail" id="eventRail">
+        <button type="button" class="wb-rail-toggle" id="btnToggleRail" aria-expanded="false">
+          <span class="rail-dot"></span>
+          <span>本次尽调操作记录</span>
+          <span class="mono wb-rail-count" id="railCount">1</span>
+          <span class="rail-arrow">▾</span>
+        </button>
+        <div class="wb-rail-list hidden" id="railList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slide-Over Recent Archives Drawer -->
+  <div class="wb-backdrop hidden" id="drawerBackdrop"></div>
+  <aside class="wb-drawer hidden" id="dossierDrawer" aria-label="最近档案">
+    <div class="wb-drawer-head">
+      <div>
+        <span class="wb-kicker mono">ARCHIVES</span>
+        <h3>最近尽调档案</h3>
+      </div>
+      <button type="button" class="wb-close" id="btnDrawerClose">✕</button>
+    </div>
+    <div class="wb-drawer-tabs">
+      <button type="button" class="wb-dtab active" data-dtab="active">最近档案</button>
+      <button type="button" class="wb-dtab" data-dtab="deleted">已删除档案</button>
+    </div>
+    <div class="wb-drawer-trash-bar hidden" id="drawerTrashBar"></div>
+    <div class="wb-drawer-list" id="drawerList"></div>
+  </aside>
+
+  <div class="wb-review-modal hidden" id="fileReviewModal" role="dialog" aria-modal="true" aria-labelledby="fileReviewTitle">
+    <div class="wb-review-backdrop" id="fileReviewBackdrop"></div>
+    <section class="wb-review-dialog">
+      <header class="wb-review-header">
+        <h2 id="fileReviewTitle">异常与待核材料核查</h2>
+        <button type="button" class="wb-review-close" id="fileReviewClose" aria-label="关闭核查弹窗">✕</button>
+      </header>
+      <div class="wb-review-tabs" role="tablist" aria-label="材料核查分类">
+        <button type="button" role="tab" id="fileReviewFailedTab" data-review-tab="failed" aria-selected="false">异常失败 (0)</button>
+        <button type="button" role="tab" id="fileReviewAmberTab" data-review-tab="amber" aria-selected="false">待核归属 (0)</button>
+      </div>
+      <div class="wb-review-list" id="fileReviewList" role="tabpanel" aria-live="polite"></div>
+    </section>
+  </div>
+
+  <!-- ==================== IN-PAGE QUICKLOOK ORIGINAL DOCUMENT MODAL ==================== -->
+  <div class="ql-modal hidden" id="docQuickLookModal" role="dialog" aria-modal="true" aria-labelledby="qlTitle">
+    <div class="ql-backdrop" id="qlBackdrop"></div>
+    <div class="ql-dialog">
+      <header class="ql-header">
+        <div class="ql-title-group">
+          <span class="ql-badge mono" id="qlBadge">原件审阅</span>
+          <div class="ql-titles">
+            <strong id="qlTitle">原始材料预览</strong>
+            <small class="mono" id="qlMeta"></small>
+          </div>
+        </div>
+
+        <div class="ql-center-controls">
+          <div class="ql-seg hidden" id="qlModeSwitch">
+            <button type="button" class="ql-seg-btn active" data-ql-mode="evidence">高亮定位页</button>
+            <button type="button" class="ql-seg-btn" data-ql-mode="original">完整原件全文</button>
+          </div>
+
+          <div class="ql-ctrl-pill mono hidden" id="qlPageNav">
+            <button type="button" class="ql-icon-btn" id="qlPrevPage" title="上一页 (←)">‹</button>
+            <span id="qlPageLabel">1 / 1</span>
+            <button type="button" class="ql-icon-btn" id="qlNextPage" title="下一页 (→)">›</button>
+          </div>
+
+          <div class="ql-ctrl-pill mono hidden" id="qlZoomBar">
+            <button type="button" class="ql-icon-btn" id="qlZoomOut" title="缩小">−</button>
+            <button type="button" class="ql-zoom-pct" id="qlZoomReset" title="点击复位 100%">100%</button>
+            <button type="button" class="ql-icon-btn" id="qlZoomIn" title="放大">+</button>
+            <span class="ql-sep"></span>
+            <button type="button" class="ql-icon-btn wide" id="qlRotateBtn" title="顺时针旋转 90°">↻ 旋转</button>
+          </div>
+        </div>
+
+        <div class="ql-right-actions">
+          <button type="button" class="ql-close-btn ql-download" id="qlDownloadBtn">↓ 下载原件</button>
+          <button type="button" class="ql-close-btn" id="qlCloseBtn" title="关闭弹窗 (Esc)">✕ 关闭</button>
+        </div>
+      </header>
+
+      <div class="ql-stage" id="qlStage"></div>
+
+      <footer class="ql-footer hidden" id="qlFooter">
+        <div class="ql-quote-strip">
+          <span class="mono ql-q-kicker">原文逐字摘录</span>
+          <div class="ql-q-body" id="qlQuoteBody"></div>
+        </div>
+        <button type="button" class="ds-lime-cta sm hidden" id="qlAdoptBtn">✓ 采纳此来源值并关闭</button>
+      </footer>
+    </div>
+  </div>
+
+  <div class="wb-assess-modal hidden" id="aiAssessModal" role="dialog" aria-modal="true" aria-labelledby="aiAssessModalTitle">
+    <div class="wb-assess-modal-card">
+      <div class="wb-assess-spinner" aria-hidden="true"></div>
+      <span class="mono wb-kicker">AI CREDIT ASSESSMENT · 实时智能尽调分析</span>
+      <h4 id="aiAssessModalTitle">正在调用大模型生成初步授信审查建议…</h4>
+      <p id="aiAssessModalDesc">系统正在汇总当前已识别材料、财务比率与外部查询结果，结合行业特征实时分析，通常需要 10–15 秒，请稍候。</p>
+      <button type="button" class="wb-dark-ghost sm" id="btnHideAssessModal">先进入审稿页（后台继续评估）</button>
+    </div>
+  </div>
+
+  <div class="wb-toasts" id="toastStack"></div>
+  <button type="button" class="wb-back-top" id="btnFloatingBackTop" aria-label="回到审稿顶部" title="回到审稿顶部">↑ 顶部</button>
+
+  <footer class="wb-footer">
+    <span>赣州银行 · 一键尽调工作台</span>
+    <span>报告由智能辅助生成，须经客户经理审核。</span>
+  </footer>
+
+  <script type="module" src="/effects.js?v=20261204d"></script>
+  <script type="module" src="/app.js?v=20261204d"></script>
+</body>
+</html>

@@ -1,0 +1,3908 @@
+{
+  "version": "20260930.1",
+  "templates": {
+    "template2": {
+      "template_sha256": "abf4e2f331389fdd5cefbf5f5f7532557906ba36f795e8dd28368b68d9f882be",
+      "mapping_sha256": "3a1a0facb7255ff22065c356e30f9e608d3df488d751f897198745b54613e8f5",
+      "source_sha256": "c47d5d545a37994582e87fa676765c123c665da300ef77375b4ab66d5d3c8e9b",
+      "positions": {
+        "授信单位": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[8]"
+          }
+        ],
+        "授信额度": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[9]"
+          }
+        ],
+        "续贷": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[9]"
+          }
+        ],
+        "新增": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[9]"
+          }
+        ],
+        "流动资金循环贷款": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[10]"
+          }
+        ],
+        "授信用途_授信综述": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[11]"
+          }
+        ],
+        "授信期限": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[12]"
+          }
+        ],
+        "利率_授信综述": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[13]"
+          }
+        ],
+        "担保方式_授信综述": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[14]"
+          }
+        ],
+        "主办调查人": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[18]"
+          }
+        ],
+        "协办调查人": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[18]"
+          }
+        ],
+        "授信综述_年": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[20]"
+          }
+        ],
+        "授信综述_月": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[20]"
+          }
+        ],
+        "授信综述_日": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[20]"
+          }
+        ],
+        "is_续贷": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[9]"
+          }
+        ],
+        "is_新增": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[9]"
+          }
+        ],
+        "申请人名称": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[1]/w:tc[2]/w:p"
+          }
+        ],
+        "统一社会信用代码": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[1]/w:tc[4]/w:p"
+          }
+        ],
+        "申请产品": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[1]/w:tc[6]/w:p"
+          }
+        ],
+        "申请授信额度": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[3]/w:tc[2]/w:p"
+          }
+        ],
+        "利率_借款人申请": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[3]/w:tc[4]/w:p"
+          }
+        ],
+        "担保方式_借款人申请": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[3]/w:tc[8]/w:p"
+          }
+        ],
+        "信用等级": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[4]/w:tc[2]/w:p"
+          }
+        ],
+        "集团限额": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[4]/w:tc[4]/w:p"
+          }
+        ],
+        "授信用途_借款人申请": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[4]/w:tc[6]/w:p"
+          }
+        ],
+        "是否首贷户": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[4]/w:tc[8]/w:p"
+          }
+        ],
+        "法人代表": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[6]/w:tc[2]/w:p"
+          }
+        ],
+        "实际控制人": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[6]/w:tc[4]/w:p"
+          }
+        ],
+        "成立时间": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[6]/w:tc[6]/w:p"
+          }
+        ],
+        "注册资本": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[6]/w:tc[8]/w:p"
+          }
+        ],
+        "经营范围": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[8]/w:tc[2]/w:p"
+          }
+        ],
+        "经营地址": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[9]/w:tc[2]/w:p"
+          }
+        ],
+        "用地面积": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[9]/w:tc[2]/w:p"
+          }
+        ],
+        "建筑面积": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[9]/w:tc[2]/w:p"
+          }
+        ],
+        "自有": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[10]/w:tc[2]/w:p"
+          }
+        ],
+        "租赁": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[10]/w:tc[2]/w:p"
+          }
+        ],
+        "租期": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[10]/w:tc[2]/w:p"
+          }
+        ],
+        "租金": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[10]/w:tc[2]/w:p"
+          }
+        ],
+        "主要股东": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[2]/w:p"
+          }
+        ],
+        "股权比例": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[2]/w:p"
+          }
+        ],
+        "主要股东1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[3]/w:p"
+          }
+        ],
+        "股权比例1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[3]/w:p"
+          }
+        ],
+        "主要股东2": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[4]/w:p"
+          }
+        ],
+        "股权比例2": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[4]/w:p"
+          }
+        ],
+        "主要股东3": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[5]/w:p"
+          }
+        ],
+        "股权比例3": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[5]/w:p"
+          }
+        ],
+        "主要股东4": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[6]/w:p"
+          }
+        ],
+        "股权比例4": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[6]/w:p"
+          }
+        ],
+        "主要股东5": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[7]/w:p"
+          }
+        ],
+        "股权比例5": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[7]/w:p"
+          }
+        ],
+        "公司基本信息异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p[1]"
+          }
+        ],
+        "公司变更信息异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p[1]"
+          }
+        ],
+        "公司章程条款异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p[2]"
+          }
+        ],
+        "公司特殊决议事项": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p[2]"
+          }
+        ],
+        "is_公司变更信息异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p[1]"
+          }
+        ],
+        "is_公司章程条款异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p[2]"
+          }
+        ],
+        "is_公司基本信息异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p[1]"
+          }
+        ],
+        "is_公司特殊决议事项": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p[2]"
+          }
+        ],
+        "借款人征信情况及不良记录": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[15]/w:tc[2]/w:p"
+          }
+        ],
+        "借款人涉诉情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[16]/w:tc[2]/w:p"
+          }
+        ],
+        "姓名": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[18]/w:tc[2]/w:p"
+          }
+        ],
+        "身份证号": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[18]/w:tc[4]/w:p[1]"
+          }
+        ],
+        "年龄": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[18]/w:tc[6]/w:p"
+          }
+        ],
+        "婚况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[18]/w:tc[8]/w:p"
+          }
+        ],
+        "联系方式": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[18]/w:tc[10]/w:p"
+          }
+        ],
+        "从事本行业年限": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[18]/w:tc[12]/w:p"
+          }
+        ],
+        "主要家庭成员": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[19]/w:tc[2]/w:p[2]"
+          }
+        ],
+        "家庭地址": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[20]/w:tc[2]/w:p[1]"
+          }
+        ],
+        "履历背景情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[21]/w:tc[2]/w:p[1]"
+          }
+        ],
+        "不良嗜好情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[22]/w:tc[2]/w:p"
+          }
+        ],
+        "实际控制人近24个月征信逾期及涉诉情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[24]/w:tc[2]/w:p"
+          }
+        ],
+        "实际控制人资产总额": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[24]/w:tc[4]/w:p"
+          }
+        ],
+        "实际控制人主要负债明细及对外担保情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[25]/w:tc[2]/w:p"
+          }
+        ],
+        "主要股东征信、涉诉情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[25]/w:tc[4]/w:p"
+          }
+        ],
+        "主要产品及经营模式": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[27]/w:tc[2]/w:p"
+          }
+        ],
+        "与借款人有实质经营的关联企业情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[28]/w:tc[2]/w:p"
+          }
+        ],
+        "资产负债表日期": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[1]/w:tc/w:p"
+          }
+        ],
+        "现金及银行存款、微信、支付宝": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[3]/w:tc[2]/w:p"
+          }
+        ],
+        "短期贷款": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[3]/w:tc[4]/w:p"
+          }
+        ],
+        "应收账款": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[5]/w:tc[2]/w:p"
+          }
+        ],
+        "应付账款": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[5]/w:tc[4]/w:p"
+          }
+        ],
+        "预付账款": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[7]/w:tc[2]/w:p"
+          }
+        ],
+        "预收款项": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[7]/w:tc[4]/w:p"
+          }
+        ],
+        "存货": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[9]/w:tc[2]/w:p"
+          }
+        ],
+        "短期私人借款": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[9]/w:tc[4]/w:p"
+          }
+        ],
+        "其他流动资产": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[11]/w:tc[2]/w:p"
+          }
+        ],
+        "其他短期债务": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[11]/w:tc[4]/w:p"
+          }
+        ],
+        "流动资产合计": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[13]/w:tc[2]/w:p"
+          }
+        ],
+        "流动负债合计": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[13]/w:tc[4]/w:p"
+          }
+        ],
+        "固定资产": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[14]/w:tc[2]/w:p"
+          }
+        ],
+        "非流动负债合计": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[14]/w:tc[4]/w:p"
+          }
+        ],
+        "其他资产合计": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[15]/w:tc[2]/w:p"
+          }
+        ],
+        "其他负债合计": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[15]/w:tc[4]/w:p"
+          }
+        ],
+        "其他经营资产": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[16]/w:tc[2]/w:p"
+          }
+        ],
+        "其他非经营资产": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[17]/w:tc[2]/w:p"
+          }
+        ],
+        "负债合计": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[16]/w:tc[4]/w:p"
+          }
+        ],
+        "所有者权益合计": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[17]/w:tc[4]/w:p"
+          }
+        ],
+        "资产总计": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[18]/w:tc[2]/w:p"
+          }
+        ],
+        "负债和所有者权益合计": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[18]/w:tc[4]/w:p"
+          }
+        ],
+        "本行担保金额": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[19]/w:tc[2]/w:p"
+          }
+        ],
+        "他行担保金额": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[19]/w:tc[4]/w:p"
+          }
+        ],
+        "其他或有负债": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[33]/w:tc/w:tbl/w:tr[19]/w:tc[6]/w:p"
+          }
+        ],
+        "利润表日期": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[1]/w:tc/w:p"
+          }
+        ],
+        "营业收入": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[3]/w:tc[2]/w:p"
+          }
+        ],
+        "减：营业成本": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[4]/w:tc[2]/w:p"
+          }
+        ],
+        "营业税金及附加": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[5]/w:tc[2]/w:p"
+          }
+        ],
+        "营业费用": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[6]/w:tc[2]/w:p"
+          }
+        ],
+        "管理费用": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[7]/w:tc[2]/w:p"
+          }
+        ],
+        "财务费用": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[8]/w:tc[2]/w:p"
+          }
+        ],
+        "资产减值损失": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[9]/w:tc[2]/w:p"
+          }
+        ],
+        "加：公允价值变动收益": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[10]/w:tc[2]/w:p"
+          }
+        ],
+        "投资收益": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[11]/w:tc[2]/w:p"
+          }
+        ],
+        "营业利润": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[12]/w:tc[2]/w:p"
+          }
+        ],
+        "加：营业外收入": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[13]/w:tc[2]/w:p"
+          }
+        ],
+        "减：营业外支出": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[14]/w:tc[2]/w:p"
+          }
+        ],
+        "利润总额": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[15]/w:tc[2]/w:p"
+          }
+        ],
+        "减：所得税": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[16]/w:tc[2]/w:p"
+          }
+        ],
+        "净利润": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[17]/w:tc[2]/w:p"
+          }
+        ],
+        "对现金流的分析": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[18]/w:tc[2]/w:p"
+          }
+        ],
+        "营业额交叉检验": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc/w:tbl/w:tr[19]/w:tc[2]/w:p"
+          }
+        ],
+        "资产负债率": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[36]/w:tc[3]/w:p"
+          }
+        ],
+        "流动比率": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[36]/w:tc[5]/w:p"
+          }
+        ],
+        "速动比率": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[36]/w:tc[7]/w:p"
+          }
+        ],
+        "资金需求测算及还款来源分析": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[38]/w:tc[2]/w:p"
+          }
+        ],
+        "本次授信用途": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc[2]/w:p"
+          }
+        ],
+        "风险分析": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[43]/w:tc[2]/w:p"
+          }
+        ],
+        "风险防控措施": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[44]/w:tc[2]/w:p"
+          }
+        ],
+        "授信金额": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[46]/w:tc[2]/w:p"
+          }
+        ],
+        "授信结论期限": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[46]/w:tc[4]/w:p"
+          }
+        ],
+        "授信结论利率": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[46]/w:tc[6]/w:p"
+          }
+        ],
+        "授信结论担保方式": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[46]/w:tc[8]/w:p"
+          }
+        ],
+        "还款方式": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[46]/w:tc[10]/w:p"
+          }
+        ],
+        "详细用信条件": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[47]/w:tc/w:p"
+          }
+        ],
+        "经营证照": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[7]/w:tc[2]/w:p"
+          }
+        ],
+        "特殊证照": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[7]/w:tc[4]/w:p"
+          }
+        ],
+        "主要股东6": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[8]/w:p"
+          }
+        ],
+        "股权比例6": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[8]/w:p"
+          }
+        ],
+        "期限_借款人申请": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[3]/w:tc[6]/w:p"
+          }
+        ]
+      }
+    },
+    "puhui": {
+      "template_sha256": "f15b0bc0b1692dbcc0bdce07c3d3c66c73c3627d4bb33393c620ffa5d1271b97",
+      "mapping_sha256": "f7ec2e45f44812e9878d938cbd12785a0c2bbe051c218ca59768729e7696daff",
+      "source_sha256": "7bde82d394339441af18d7f729f424a1c6477554e17602866625a765e4ae88e2",
+      "positions": {
+        "授信单位": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[8]"
+          }
+        ],
+        "授信额度": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[9]"
+          }
+        ],
+        "续贷": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[9]"
+          }
+        ],
+        "新增": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[9]"
+          }
+        ],
+        "流动资金循环贷款": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[10]"
+          }
+        ],
+        "授信用途_授信综述": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[11]"
+          }
+        ],
+        "授信期限": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[12]"
+          }
+        ],
+        "利率_授信综述": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[13]"
+          }
+        ],
+        "担保方式_授信综述": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[14]"
+          }
+        ],
+        "主办调查人": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[18]"
+          }
+        ],
+        "协办调查人": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[18]"
+          }
+        ],
+        "授信综述_年": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[20]"
+          }
+        ],
+        "授信综述_月": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[20]"
+          }
+        ],
+        "授信综述_日": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[20]"
+          }
+        ],
+        "is_续贷": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[9]"
+          }
+        ],
+        "is_新增": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[9]"
+          }
+        ],
+        "申请人名称": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[1]/w:tc[2]/w:p"
+          }
+        ],
+        "统一社会信用代码": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[1]/w:tc[4]/w:p"
+          }
+        ],
+        "申请产品": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[1]/w:tc[6]/w:p"
+          }
+        ],
+        "申请授信额度": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[3]/w:tc[2]/w:p"
+          }
+        ],
+        "利率_借款人申请": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[3]/w:tc[4]/w:p"
+          }
+        ],
+        "担保方式_借款人申请": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[3]/w:tc[8]/w:p"
+          }
+        ],
+        "信用等级": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[4]/w:tc[2]/w:p"
+          }
+        ],
+        "集团限额": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[4]/w:tc[4]/w:p"
+          }
+        ],
+        "授信用途_借款人申请": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[4]/w:tc[6]/w:p"
+          }
+        ],
+        "是否首贷户": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[4]/w:tc[8]/w:p"
+          }
+        ],
+        "法人代表": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[6]/w:tc[2]/w:p"
+          }
+        ],
+        "实际控制人": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[6]/w:tc[4]/w:p"
+          }
+        ],
+        "成立时间": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[6]/w:tc[6]/w:p"
+          }
+        ],
+        "注册资本": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[6]/w:tc[8]/w:p"
+          }
+        ],
+        "经营范围": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[8]/w:tc[2]/w:p"
+          }
+        ],
+        "经营地址": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[9]/w:tc[2]/w:p"
+          }
+        ],
+        "用地面积": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[9]/w:tc[2]/w:p"
+          }
+        ],
+        "建筑面积": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[9]/w:tc[2]/w:p"
+          }
+        ],
+        "自有": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[10]/w:tc[2]/w:p"
+          }
+        ],
+        "租赁": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[10]/w:tc[2]/w:p"
+          }
+        ],
+        "租期": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[10]/w:tc[2]/w:p"
+          }
+        ],
+        "租金": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[10]/w:tc[2]/w:p"
+          }
+        ],
+        "主要股东": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[2]/w:p"
+          }
+        ],
+        "股权比例": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[2]/w:p"
+          }
+        ],
+        "主要股东1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[3]/w:p"
+          }
+        ],
+        "股权比例1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[3]/w:p"
+          }
+        ],
+        "主要股东2": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[4]/w:p"
+          }
+        ],
+        "股权比例2": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[4]/w:p"
+          }
+        ],
+        "主要股东3": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[5]/w:p"
+          }
+        ],
+        "股权比例3": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[5]/w:p"
+          }
+        ],
+        "主要股东4": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[6]/w:p"
+          }
+        ],
+        "股权比例4": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[6]/w:p"
+          }
+        ],
+        "主要股东5": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[7]/w:p"
+          }
+        ],
+        "股权比例5": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[7]/w:p"
+          }
+        ],
+        "公司变更信息异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p[1]"
+          }
+        ],
+        "公司章程条款异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p[2]"
+          }
+        ],
+        "公司基本信息异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p[1]"
+          }
+        ],
+        "公司特殊决议事项": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p[2]"
+          }
+        ],
+        "is_公司变更信息异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p[1]"
+          }
+        ],
+        "is_公司章程条款异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p[2]"
+          }
+        ],
+        "is_公司基本信息异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p[1]"
+          }
+        ],
+        "is_公司特殊决议事项": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p[2]"
+          }
+        ],
+        "借款人征信情况及不良记录": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[15]/w:tc[2]/w:p"
+          }
+        ],
+        "借款人涉诉情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[16]/w:tc[2]/w:p"
+          }
+        ],
+        "姓名": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[18]/w:tc[2]/w:p"
+          }
+        ],
+        "身份证号": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[18]/w:tc[4]/w:p"
+          }
+        ],
+        "年龄": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[18]/w:tc[6]/w:p"
+          }
+        ],
+        "婚况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[18]/w:tc[8]/w:p"
+          }
+        ],
+        "联系方式": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[18]/w:tc[10]/w:p"
+          }
+        ],
+        "从事本行业年限": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[18]/w:tc[12]/w:p"
+          }
+        ],
+        "主要家庭成员": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[19]/w:tc[2]/w:p"
+          }
+        ],
+        "家庭地址": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[20]/w:tc[2]/w:p"
+          }
+        ],
+        "履历背景情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[21]/w:tc[2]/w:p"
+          }
+        ],
+        "不良嗜好情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[22]/w:tc[2]/w:p"
+          }
+        ],
+        "实际控制人近24个月征信逾期及涉诉情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[24]/w:tc[2]/w:p"
+          }
+        ],
+        "实际控制人主要资产明细": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[24]/w:tc[4]/w:p"
+          }
+        ],
+        "实际控制人主要负债明细及对外担保情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[25]/w:tc[2]/w:p"
+          }
+        ],
+        "主要股东征信、涉诉情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[25]/w:tc[4]/w:p"
+          }
+        ],
+        "主要产品": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[27]/w:tc[2]/w:p"
+          }
+        ],
+        "前五大客户稳定性": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[27]/w:tc[4]/w:p"
+          }
+        ],
+        "员工人数": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[27]/w:tc[6]/w:p"
+          }
+        ],
+        "经营模式": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[28]/w:tc[2]/w:p"
+          }
+        ],
+        "行业分析": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[29]/w:tc[2]/w:p[1]"
+          }
+        ],
+        "与借款人有实质经营的关联企业客户名称": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[31]/w:tc[1]/w:p"
+          }
+        ],
+        "与借款人或实际控制人关系": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[31]/w:tc[2]/w:p"
+          }
+        ],
+        "经营情况简述": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[31]/w:tc[3]/w:p"
+          }
+        ],
+        "与借款人有实质经营的关联企业客户名称1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[32]/w:tc[1]/w:p"
+          }
+        ],
+        "与借款人或实际控制人关系1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[32]/w:tc[2]/w:p"
+          }
+        ],
+        "经营情况简述1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[32]/w:tc[3]/w:p"
+          }
+        ],
+        "资产负债表日期（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[1]/w:tc/w:p"
+          }
+        ],
+        "资产负债表日期（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[1]/w:tc/w:p"
+          }
+        ],
+        "现金及银行存款、微信、支付宝（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[3]/w:tc[2]/w:p"
+          }
+        ],
+        "现金及银行存款、微信、支付宝（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[3]/w:tc[3]/w:p"
+          }
+        ],
+        "短期贷款（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[3]/w:tc[5]/w:p"
+          }
+        ],
+        "短期贷款（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[3]/w:tc[6]/w:p"
+          }
+        ],
+        "应收账款（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[5]/w:tc[2]/w:p"
+          }
+        ],
+        "应收账款（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[5]/w:tc[3]/w:p"
+          }
+        ],
+        "应付账款（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[5]/w:tc[5]/w:p"
+          }
+        ],
+        "应付账款（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[5]/w:tc[6]/w:p"
+          }
+        ],
+        "预付账款（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[7]/w:tc[2]/w:p"
+          }
+        ],
+        "预付账款（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[7]/w:tc[3]/w:p"
+          }
+        ],
+        "预收款项（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[7]/w:tc[5]/w:p"
+          }
+        ],
+        "预收款项（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[7]/w:tc[6]/w:p"
+          }
+        ],
+        "存货（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[9]/w:tc[2]/w:p"
+          }
+        ],
+        "存货（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[9]/w:tc[3]/w:p"
+          }
+        ],
+        "短期私人借款（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[9]/w:tc[5]/w:p"
+          }
+        ],
+        "短期私人借款（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[9]/w:tc[6]/w:p"
+          }
+        ],
+        "其他流动资产（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[11]/w:tc[2]/w:p"
+          }
+        ],
+        "其他流动资产（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[11]/w:tc[3]/w:p"
+          }
+        ],
+        "其他短期债务（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[11]/w:tc[5]/w:p"
+          }
+        ],
+        "其他短期债务（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[11]/w:tc[6]/w:p"
+          }
+        ],
+        "流动资产合计（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[13]/w:tc[2]/w:p"
+          }
+        ],
+        "流动资产合计（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[13]/w:tc[3]/w:p"
+          }
+        ],
+        "流动负债合计（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[13]/w:tc[5]/w:p"
+          }
+        ],
+        "流动负债合计（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[13]/w:tc[6]/w:p"
+          }
+        ],
+        "固定资产（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[14]/w:tc[2]/w:p"
+          }
+        ],
+        "固定资产（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[14]/w:tc[3]/w:p"
+          }
+        ],
+        "非流动负债合计（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[14]/w:tc[5]/w:p"
+          }
+        ],
+        "非流动负债合计（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[14]/w:tc[6]/w:p"
+          }
+        ],
+        "其他资产合计（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[15]/w:tc[2]/w:p"
+          }
+        ],
+        "其他资产合计（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[15]/w:tc[3]/w:p"
+          }
+        ],
+        "其他负债合计（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[15]/w:tc[5]/w:p"
+          }
+        ],
+        "其他负债合计（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[15]/w:tc[6]/w:p"
+          }
+        ],
+        "其他经营资产（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[16]/w:tc[2]/w:p"
+          }
+        ],
+        "其他经营资产（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[16]/w:tc[3]/w:p"
+          }
+        ],
+        "其他非经营资产（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[17]/w:tc[2]/w:p"
+          }
+        ],
+        "其他非经营资产（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[17]/w:tc[3]/w:p"
+          }
+        ],
+        "负债合计（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[16]/w:tc[5]/w:p"
+          }
+        ],
+        "负债合计（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[16]/w:tc[6]/w:p"
+          }
+        ],
+        "所有者权益合计（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[17]/w:tc[5]/w:p"
+          }
+        ],
+        "所有者权益合计（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[17]/w:tc[6]/w:p"
+          }
+        ],
+        "资产总计（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[18]/w:tc[2]/w:p"
+          }
+        ],
+        "资产总计（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[18]/w:tc[3]/w:p"
+          }
+        ],
+        "负债和所有者权益合计（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[18]/w:tc[5]/w:p"
+          }
+        ],
+        "负债和所有者权益合计（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[18]/w:tc[6]/w:p"
+          }
+        ],
+        "担保对象": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[20]/w:tc[1]/w:p"
+          }
+        ],
+        "担保期限": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[20]/w:tc[2]/w:p"
+          }
+        ],
+        "风险描述": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[20]/w:tc[3]/w:p"
+          }
+        ],
+        "本行担保金额": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[22]/w:tc[2]/w:p"
+          }
+        ],
+        "他行担保金额": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[22]/w:tc[4]/w:p"
+          }
+        ],
+        "其他或有负债": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc/w:tbl/w:tr[22]/w:tc[6]/w:p"
+          }
+        ],
+        "利润表日期（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[2]/w:tc[2]/w:p"
+          }
+        ],
+        "利润表日期（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[2]/w:tc[3]/w:p"
+          }
+        ],
+        "营业收入（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[3]/w:tc[2]/w:p"
+          }
+        ],
+        "营业收入（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[3]/w:tc[3]/w:p"
+          }
+        ],
+        "减：营业成本（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[4]/w:tc[2]/w:p"
+          }
+        ],
+        "减：营业成本（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[4]/w:tc[3]/w:p"
+          }
+        ],
+        "营业税金及附加（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[5]/w:tc[2]/w:p"
+          }
+        ],
+        "营业税金及附加（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[5]/w:tc[3]/w:p"
+          }
+        ],
+        "营业费用（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[6]/w:tc[2]/w:p"
+          }
+        ],
+        "营业费用（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[6]/w:tc[3]/w:p"
+          }
+        ],
+        "管理费用（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[7]/w:tc[2]/w:p"
+          }
+        ],
+        "管理费用（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[7]/w:tc[3]/w:p"
+          }
+        ],
+        "财务费用（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[8]/w:tc[2]/w:p"
+          }
+        ],
+        "财务费用（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[8]/w:tc[3]/w:p"
+          }
+        ],
+        "资产减值损失（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[9]/w:tc[2]/w:p"
+          }
+        ],
+        "资产减值损失（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[9]/w:tc[3]/w:p"
+          }
+        ],
+        "加：公允价值变动收益（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[10]/w:tc[2]/w:p"
+          }
+        ],
+        "加：公允价值变动收益（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[10]/w:tc[3]/w:p"
+          }
+        ],
+        "投资收益（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[11]/w:tc[2]/w:p"
+          }
+        ],
+        "投资收益（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[11]/w:tc[3]/w:p"
+          }
+        ],
+        "营业利润（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[12]/w:tc[2]/w:p"
+          }
+        ],
+        "营业利润（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[12]/w:tc[3]/w:p"
+          }
+        ],
+        "加：营业外收入（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[13]/w:tc[2]/w:p"
+          }
+        ],
+        "加：营业外收入（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[13]/w:tc[3]/w:p"
+          }
+        ],
+        "减：营业外支出（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[14]/w:tc[2]/w:p"
+          }
+        ],
+        "减：营业外支出（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[14]/w:tc[3]/w:p"
+          }
+        ],
+        "利润总额（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[15]/w:tc[2]/w:p"
+          }
+        ],
+        "利润总额（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[15]/w:tc[3]/w:p"
+          }
+        ],
+        "减：所得税（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[16]/w:tc[2]/w:p"
+          }
+        ],
+        "减：所得税（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[16]/w:tc[3]/w:p"
+          }
+        ],
+        "净利润（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[17]/w:tc[2]/w:p"
+          }
+        ],
+        "净利润（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[17]/w:tc[3]/w:p"
+          }
+        ],
+        "对现金流的分析": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[18]/w:tc[2]/w:p"
+          }
+        ],
+        "营业额交叉检验": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc/w:tbl/w:tr[19]/w:tc[2]/w:p"
+          }
+        ],
+        "资产负债率": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[40]/w:tc[4]/w:p"
+          }
+        ],
+        "流动比率": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[40]/w:tc[6]/w:p"
+          }
+        ],
+        "速动比率": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[40]/w:tc[8]/w:p"
+          }
+        ],
+        "主要财务科目": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[41]/w:tc[3]/w:p[2]"
+          }
+        ],
+        "主要结算情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[42]/w:tc[3]/w:p"
+          }
+        ],
+        "资金需求测算及还款来源分析": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[44]/w:tc[2]/w:p"
+          }
+        ],
+        "本次授信用途": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[45]/w:tc[2]/w:p"
+          }
+        ],
+        "风险分析": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[49]/w:tc[2]/w:p"
+          }
+        ],
+        "风险防控措施": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[50]/w:tc[2]/w:p"
+          }
+        ],
+        "授信金额": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc[2]/w:p"
+          }
+        ],
+        "授信结论期限": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc[4]/w:p"
+          }
+        ],
+        "授信结论利率": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc[6]/w:p"
+          }
+        ],
+        "授信结论担保方式": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc[8]/w:p"
+          }
+        ],
+        "还款方式": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc[10]/w:p"
+          }
+        ],
+        "详细用信条件": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[53]/w:tc/w:p"
+          }
+        ],
+        "经营证照": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[7]/w:tc[2]/w:p"
+          }
+        ],
+        "特殊证照": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[7]/w:tc[4]/w:p"
+          }
+        ],
+        "主要股东6": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[8]/w:p"
+          }
+        ],
+        "股权比例6": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[8]/w:p"
+          }
+        ],
+        "期限_借款人申请": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[3]/w:tc[6]/w:p"
+          }
+        ]
+      }
+    },
+    "template3": {
+      "template_sha256": "d4f7aded59ff80ddf49f66d4d3431e3e9b1b7758f8a1b4937914b604fcdce684",
+      "mapping_sha256": "8edb009f3d26e7635c4233a6de9c7efda06a90ffdb73731897402f0c9ece85eb",
+      "source_sha256": "cf2a9e01925db0f060f0835dbb2dd6233f5ad35c2c901f246db867a025e555ea",
+      "positions": {
+        "授信单位": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[8]"
+          }
+        ],
+        "授信额度": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[9]"
+          }
+        ],
+        "续贷": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[9]"
+          }
+        ],
+        "新增": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[9]"
+          }
+        ],
+        "流动资金循环贷款": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[10]"
+          }
+        ],
+        "授信用途_授信综述": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[11]"
+          }
+        ],
+        "授信期限": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[12]"
+          }
+        ],
+        "利率_授信综述": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[13]"
+          }
+        ],
+        "担保方式_授信综述": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[14]"
+          }
+        ],
+        "主办调查人": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[18]"
+          }
+        ],
+        "协办调查人": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[18]"
+          }
+        ],
+        "授信综述_年": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[20]"
+          }
+        ],
+        "授信综述_月": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[20]"
+          }
+        ],
+        "授信综述_日": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[20]"
+          }
+        ],
+        "is_续贷": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[9]"
+          }
+        ],
+        "is_新增": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:p[9]"
+          }
+        ],
+        "申请人名称": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[1]/w:tc[2]/w:p"
+          }
+        ],
+        "统一社会信用代码": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[1]/w:tc[4]/w:p"
+          }
+        ],
+        "申请产品": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[1]/w:tc[6]/w:p"
+          }
+        ],
+        "申请授信额度": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[3]/w:tc[2]/w:p"
+          }
+        ],
+        "利率_借款人申请": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[3]/w:tc[4]/w:p"
+          }
+        ],
+        "担保方式_借款人申请": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[3]/w:tc[8]/w:p"
+          }
+        ],
+        "信用等级": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[4]/w:tc[2]/w:p"
+          }
+        ],
+        "集团限额": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[4]/w:tc[4]/w:p"
+          }
+        ],
+        "授信用途_借款人申请": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[4]/w:tc[6]/w:p"
+          }
+        ],
+        "是否首贷户": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[4]/w:tc[8]/w:p"
+          }
+        ],
+        "法人代表": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[6]/w:tc[2]/w:p"
+          }
+        ],
+        "实际控制人": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[6]/w:tc[4]/w:p"
+          }
+        ],
+        "成立时间": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[6]/w:tc[6]/w:p"
+          }
+        ],
+        "注册资本": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[6]/w:tc[8]/w:p"
+          }
+        ],
+        "经营范围": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[9]/w:tc[2]/w:p"
+          }
+        ],
+        "企业性质": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[8]/w:tc[2]/w:p"
+          }
+        ],
+        "环评情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[8]/w:tc[4]/w:p"
+          }
+        ],
+        "经营地址": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[10]/w:tc[2]/w:p"
+          }
+        ],
+        "用地面积": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[10]/w:tc[2]/w:p"
+          }
+        ],
+        "建筑面积": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[10]/w:tc[2]/w:p"
+          }
+        ],
+        "自有": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[2]/w:p"
+          }
+        ],
+        "租赁": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[2]/w:p"
+          }
+        ],
+        "租期": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[2]/w:p"
+          }
+        ],
+        "租金": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[11]/w:tc[2]/w:p"
+          }
+        ],
+        "主要股东": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[2]/w:p"
+          }
+        ],
+        "股权比例": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[2]/w:p"
+          }
+        ],
+        "主要股东1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[3]/w:p"
+          }
+        ],
+        "股权比例1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[3]/w:p"
+          }
+        ],
+        "主要股东2": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[4]/w:p"
+          }
+        ],
+        "股权比例2": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[4]/w:p"
+          }
+        ],
+        "主要股东3": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[5]/w:p"
+          }
+        ],
+        "股权比例3": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[5]/w:p"
+          }
+        ],
+        "主要股东4": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[6]/w:p"
+          }
+        ],
+        "股权比例4": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[6]/w:p"
+          }
+        ],
+        "主要股东5": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[7]/w:p"
+          }
+        ],
+        "股权比例5": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[7]/w:p"
+          }
+        ],
+        "公司变更信息异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[15]/w:tc[2]/w:p[1]"
+          }
+        ],
+        "公司章程条款异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[15]/w:tc[2]/w:p[2]"
+          }
+        ],
+        "公司基本信息异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[15]/w:tc[2]/w:p[1]"
+          }
+        ],
+        "公司特殊决议事项": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[15]/w:tc[2]/w:p[2]"
+          }
+        ],
+        "is_公司变更信息异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[15]/w:tc[2]/w:p[1]"
+          }
+        ],
+        "is_公司章程条款异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[15]/w:tc[2]/w:p[2]"
+          }
+        ],
+        "is_公司基本信息异常": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[15]/w:tc[2]/w:p[1]"
+          }
+        ],
+        "is_公司特殊决议事项": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[15]/w:tc[2]/w:p[2]"
+          }
+        ],
+        "股权架构图": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[14]/w:tc[2]/w:p"
+          }
+        ],
+        "借款人征信情况及不良记录": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[17]/w:tc[2]/w:p"
+          }
+        ],
+        "借款人涉诉情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[20]/w:tc[2]/w:p"
+          }
+        ],
+        "借款人实际授信明细及合计": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[18]/w:tc[2]/w:p"
+          }
+        ],
+        "借款人对外担保具体情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[19]/w:tc[2]/w:p"
+          }
+        ],
+        "信用评价": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[21]/w:tc[2]/w:p"
+          }
+        ],
+        "姓名": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[23]/w:tc[2]/w:p"
+          }
+        ],
+        "身份证号": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[23]/w:tc[4]/w:p[2]"
+          }
+        ],
+        "年龄": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[23]/w:tc[6]/w:p"
+          }
+        ],
+        "婚况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[23]/w:tc[8]/w:p"
+          }
+        ],
+        "联系方式": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[23]/w:tc[10]/w:p"
+          }
+        ],
+        "从事本行业年限": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[23]/w:tc[12]/w:p"
+          }
+        ],
+        "主要家庭成员": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[24]/w:tc[2]/w:p"
+          }
+        ],
+        "家庭地址": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[25]/w:tc[2]/w:p[2]"
+          }
+        ],
+        "履历背景情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[26]/w:tc[2]/w:p[2]"
+          }
+        ],
+        "不良嗜好情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[27]/w:tc[2]/w:p"
+          }
+        ],
+        "实际控制人近24个月征信逾期及涉诉情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[29]/w:tc[2]/w:p"
+          }
+        ],
+        "实际控制人主要资产明细": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[30]/w:tc[4]/w:p"
+          }
+        ],
+        "实际控制人实际负债明细及合计": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[29]/w:tc[4]/w:p"
+          }
+        ],
+        "实际控制人主要股东对外担保情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[30]/w:tc[2]/w:p"
+          }
+        ],
+        "其他股东征信记录及不良、涉诉情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[31]/w:tc[2]/w:p"
+          }
+        ],
+        "其他股东实际负债明细及合计": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[31]/w:tc[4]/w:p"
+          }
+        ],
+        "其他股东资产明细": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[32]/w:tc[2]/w:p"
+          }
+        ],
+        "主要产品": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[34]/w:tc[2]/w:p"
+          }
+        ],
+        "前五大客户稳定性": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[34]/w:tc[4]/w:p"
+          }
+        ],
+        "员工人数": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[34]/w:tc[6]/w:p"
+          }
+        ],
+        "上年纳税额": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc[2]/w:p"
+          }
+        ],
+        "上年度电费": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc[4]/w:p"
+          }
+        ],
+        "上年度水费": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[35]/w:tc[6]/w:p"
+          }
+        ],
+        "环保手续（是否符合绿色信贷）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[41]/w:tc[2]/w:p"
+          }
+        ],
+        "主要上下游（前五大上下游客户名称）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[42]/w:tc[2]/w:p"
+          }
+        ],
+        "其他": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[43]/w:tc[2]/w:p"
+          }
+        ],
+        "经营模式": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[40]/w:tc[2]/w:p"
+          }
+        ],
+        "与借款人有实质经营的关联企业客户名称": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc[1]/w:p"
+          }
+        ],
+        "与借款人或实际控制人关系": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc[2]/w:p"
+          }
+        ],
+        "经营情况简述": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc[3]/w:p"
+          }
+        ],
+        "财务情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc[4]/w:p"
+          }
+        ],
+        "授信情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc[5]/w:p"
+          }
+        ],
+        "与借款人关联交易情况": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[37]/w:tc[6]/w:p"
+          }
+        ],
+        "与借款人有实质经营的关联企业客户名称1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[38]/w:tc[1]/w:p"
+          }
+        ],
+        "与借款人或实际控制人关系1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[38]/w:tc[2]/w:p"
+          }
+        ],
+        "经营情况简述1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[38]/w:tc[3]/w:p"
+          }
+        ],
+        "财务情况1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[38]/w:tc[4]/w:p"
+          }
+        ],
+        "授信情况1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[38]/w:tc[5]/w:p"
+          }
+        ],
+        "与借款人关联交易情况1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[38]/w:tc[6]/w:p"
+          }
+        ],
+        "与借款人有实质经营的关联企业客户名称3": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc[1]/w:p"
+          }
+        ],
+        "与借款人或实际控制人关系3": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc[2]/w:p"
+          }
+        ],
+        "经营情况简述3": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc[3]/w:p"
+          }
+        ],
+        "财务情况3": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc[4]/w:p"
+          }
+        ],
+        "授信情况3": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc[5]/w:p"
+          }
+        ],
+        "与借款人关联交易情况3": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[39]/w:tc[6]/w:p"
+          }
+        ],
+        "经营情况总体分析及评价（应有明确的结论）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[45]/w:tc[2]/w:p"
+          }
+        ],
+        "资产负债表日期（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[1]/w:tc[2]/w:p"
+          }
+        ],
+        "资产负债表日期（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[1]/w:tc[3]/w:p"
+          }
+        ],
+        "资产负债表日期（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[1]/w:tc[4]/w:p"
+          }
+        ],
+        "资产负债表日期_第二列（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[1]/w:tc[6]/w:p"
+          }
+        ],
+        "资产负债表日期_第二列（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[1]/w:tc[7]/w:p"
+          }
+        ],
+        "资产负债表日期_第二列（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[1]/w:tc[8]/w:p"
+          }
+        ],
+        "货币资金（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[2]/w:tc[2]/w:p"
+          }
+        ],
+        "货币资金（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[2]/w:tc[3]/w:p"
+          }
+        ],
+        "货币资金（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[2]/w:tc[4]/w:p"
+          }
+        ],
+        "应收票据（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[3]/w:tc[2]/w:p"
+          }
+        ],
+        "应收票据（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[3]/w:tc[3]/w:p"
+          }
+        ],
+        "应收票据（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[3]/w:tc[4]/w:p"
+          }
+        ],
+        "应收账款（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[4]/w:tc[2]/w:p"
+          }
+        ],
+        "应收账款（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[4]/w:tc[3]/w:p"
+          }
+        ],
+        "应收账款（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[4]/w:tc[4]/w:p"
+          }
+        ],
+        "预付账款（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[5]/w:tc[2]/w:p"
+          }
+        ],
+        "预付账款（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[5]/w:tc[3]/w:p"
+          }
+        ],
+        "预付账款（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[5]/w:tc[4]/w:p"
+          }
+        ],
+        "其他应收款（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[6]/w:tc[2]/w:p"
+          }
+        ],
+        "其他应收款（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[6]/w:tc[3]/w:p"
+          }
+        ],
+        "其他应收款（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[6]/w:tc[4]/w:p"
+          }
+        ],
+        "存货（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[7]/w:tc[2]/w:p"
+          }
+        ],
+        "存货（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[7]/w:tc[3]/w:p"
+          }
+        ],
+        "存货（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[7]/w:tc[4]/w:p"
+          }
+        ],
+        "其他流动资产（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[8]/w:tc[2]/w:p"
+          }
+        ],
+        "其他流动资产（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[8]/w:tc[3]/w:p"
+          }
+        ],
+        "其他流动资产（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[8]/w:tc[4]/w:p"
+          }
+        ],
+        "流动资产合计（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[9]/w:tc[2]/w:p"
+          }
+        ],
+        "流动资产合计（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[9]/w:tc[3]/w:p"
+          }
+        ],
+        "流动资产合计（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[9]/w:tc[4]/w:p"
+          }
+        ],
+        "长期股权投资（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[10]/w:tc[2]/w:p"
+          }
+        ],
+        "长期股权投资（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[10]/w:tc[3]/w:p"
+          }
+        ],
+        "长期股权投资（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[10]/w:tc[4]/w:p"
+          }
+        ],
+        "固定资产（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[11]/w:tc[2]/w:p"
+          }
+        ],
+        "固定资产（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[11]/w:tc[3]/w:p"
+          }
+        ],
+        "固定资产（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[11]/w:tc[4]/w:p"
+          }
+        ],
+        "在建工程（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[12]/w:tc[2]/w:p"
+          }
+        ],
+        "在建工程（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[12]/w:tc[3]/w:p"
+          }
+        ],
+        "在建工程（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[12]/w:tc[4]/w:p"
+          }
+        ],
+        "工程物资（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[13]/w:tc[2]/w:p"
+          }
+        ],
+        "工程物资（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[13]/w:tc[3]/w:p"
+          }
+        ],
+        "工程物资（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[13]/w:tc[4]/w:p"
+          }
+        ],
+        "固定资产清理（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[14]/w:tc[2]/w:p"
+          }
+        ],
+        "固定资产清理（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[14]/w:tc[3]/w:p"
+          }
+        ],
+        "固定资产清理（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[14]/w:tc[4]/w:p"
+          }
+        ],
+        "无形资产（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[15]/w:tc[2]/w:p"
+          }
+        ],
+        "无形资产（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[15]/w:tc[3]/w:p"
+          }
+        ],
+        "无形资产（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[15]/w:tc[4]/w:p"
+          }
+        ],
+        "长期待摊费用（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[16]/w:tc[2]/w:p"
+          }
+        ],
+        "长期待摊费用（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[16]/w:tc[3]/w:p"
+          }
+        ],
+        "长期待摊费用（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[16]/w:tc[4]/w:p"
+          }
+        ],
+        "累计摊销（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[17]/w:tc[2]/w:p"
+          }
+        ],
+        "累计摊销（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[17]/w:tc[3]/w:p"
+          }
+        ],
+        "累计摊销（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[17]/w:tc[4]/w:p"
+          }
+        ],
+        "递延所得税资产（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[18]/w:tc[2]/w:p"
+          }
+        ],
+        "递延所得税资产（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[18]/w:tc[3]/w:p"
+          }
+        ],
+        "递延所得税资产（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[18]/w:tc[4]/w:p"
+          }
+        ],
+        "资产总计（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[19]/w:tc[2]/w:p"
+          }
+        ],
+        "资产总计（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[19]/w:tc[3]/w:p"
+          }
+        ],
+        "资产总计（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[19]/w:tc[4]/w:p"
+          }
+        ],
+        "短期贷款（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[2]/w:tc[6]/w:p"
+          }
+        ],
+        "短期贷款（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[2]/w:tc[7]/w:p"
+          }
+        ],
+        "短期贷款（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[2]/w:tc[8]/w:p"
+          }
+        ],
+        "应付工资（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[3]/w:tc[6]/w:p"
+          }
+        ],
+        "应付工资（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[3]/w:tc[7]/w:p"
+          }
+        ],
+        "应付工资（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[3]/w:tc[8]/w:p"
+          }
+        ],
+        "应付账款（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[4]/w:tc[6]/w:p"
+          }
+        ],
+        "应付账款（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[4]/w:tc[7]/w:p"
+          }
+        ],
+        "应付账款（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[4]/w:tc[8]/w:p"
+          }
+        ],
+        "预收款项（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[5]/w:tc[6]/w:p"
+          }
+        ],
+        "预收款项（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[5]/w:tc[7]/w:p"
+          }
+        ],
+        "预收款项（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[5]/w:tc[8]/w:p"
+          }
+        ],
+        "应付票据（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[6]/w:tc[6]/w:p"
+          }
+        ],
+        "应付票据（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[6]/w:tc[7]/w:p"
+          }
+        ],
+        "应付票据（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[6]/w:tc[8]/w:p"
+          }
+        ],
+        "应交税费（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[7]/w:tc[6]/w:p"
+          }
+        ],
+        "应交税费（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[7]/w:tc[7]/w:p"
+          }
+        ],
+        "应交税费（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[7]/w:tc[8]/w:p"
+          }
+        ],
+        "应付利息（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[8]/w:tc[6]/w:p"
+          }
+        ],
+        "应付利息（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[8]/w:tc[7]/w:p"
+          }
+        ],
+        "应付利息（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[8]/w:tc[8]/w:p"
+          }
+        ],
+        "其他应付款（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[9]/w:tc[6]/w:p"
+          }
+        ],
+        "其他应付款（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[9]/w:tc[7]/w:p"
+          }
+        ],
+        "其他应付款（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[9]/w:tc[8]/w:p"
+          }
+        ],
+        "其他短期债务（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[10]/w:tc[6]/w:p"
+          }
+        ],
+        "其他短期债务（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[10]/w:tc[7]/w:p"
+          }
+        ],
+        "其他短期债务（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[10]/w:tc[8]/w:p"
+          }
+        ],
+        "流动负债合计（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[11]/w:tc[6]/w:p"
+          }
+        ],
+        "流动负债合计（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[11]/w:tc[7]/w:p"
+          }
+        ],
+        "流动负债合计（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[11]/w:tc[8]/w:p"
+          }
+        ],
+        "长期借款（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[12]/w:tc[6]/w:p"
+          }
+        ],
+        "长期借款（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[12]/w:tc[7]/w:p"
+          }
+        ],
+        "长期借款（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[12]/w:tc[8]/w:p"
+          }
+        ],
+        "负债合计（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[13]/w:tc[6]/w:p"
+          }
+        ],
+        "负债合计（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[13]/w:tc[7]/w:p"
+          }
+        ],
+        "负债合计（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[13]/w:tc[8]/w:p"
+          }
+        ],
+        "股本（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[14]/w:tc[6]/w:p"
+          }
+        ],
+        "股本（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[14]/w:tc[7]/w:p"
+          }
+        ],
+        "股本（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[14]/w:tc[8]/w:p"
+          }
+        ],
+        "资本公积（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[15]/w:tc[6]/w:p"
+          }
+        ],
+        "资本公积（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[15]/w:tc[7]/w:p"
+          }
+        ],
+        "资本公积（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[15]/w:tc[8]/w:p"
+          }
+        ],
+        "盈余公积（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[16]/w:tc[6]/w:p"
+          }
+        ],
+        "盈余公积（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[16]/w:tc[7]/w:p"
+          }
+        ],
+        "盈余公积（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[16]/w:tc[8]/w:p"
+          }
+        ],
+        "未分配利润（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[17]/w:tc[6]/w:p"
+          }
+        ],
+        "未分配利润（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[17]/w:tc[7]/w:p"
+          }
+        ],
+        "未分配利润（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[17]/w:tc[8]/w:p"
+          }
+        ],
+        "所有者权益合计（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[18]/w:tc[6]/w:p"
+          }
+        ],
+        "所有者权益合计（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[18]/w:tc[7]/w:p"
+          }
+        ],
+        "所有者权益合计（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[18]/w:tc[8]/w:p"
+          }
+        ],
+        "负债和所有者权益合计（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[19]/w:tc[6]/w:p"
+          }
+        ],
+        "负债和所有者权益合计（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[19]/w:tc[7]/w:p"
+          }
+        ],
+        "负债和所有者权益合计（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[51]/w:tc/w:tbl/w:tr[19]/w:tc[8]/w:p"
+          }
+        ],
+        "利润表日期（上上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[1]/w:tc[2]/w:p"
+          }
+        ],
+        "利润表日期（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[1]/w:tc[3]/w:p"
+          }
+        ],
+        "利润表日期（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[1]/w:tc[4]/w:p"
+          }
+        ],
+        "营业收入（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[2]/w:tc[2]/w:p"
+          }
+        ],
+        "营业收入（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[2]/w:tc[3]/w:p"
+          }
+        ],
+        "营业收入（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[2]/w:tc[4]/w:p"
+          }
+        ],
+        "减：营业成本（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[3]/w:tc[2]/w:p"
+          }
+        ],
+        "减：营业成本（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[3]/w:tc[3]/w:p"
+          }
+        ],
+        "减：营业成本（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[3]/w:tc[4]/w:p"
+          }
+        ],
+        "营业税金及附加（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[4]/w:tc[2]/w:p"
+          }
+        ],
+        "营业税金及附加（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[4]/w:tc[3]/w:p"
+          }
+        ],
+        "营业税金及附加（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[4]/w:tc[4]/w:p"
+          }
+        ],
+        "主营业务利润（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[5]/w:tc[2]/w:p"
+          }
+        ],
+        "主营业务利润（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[5]/w:tc[3]/w:p"
+          }
+        ],
+        "主营业务利润（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[5]/w:tc[4]/w:p"
+          }
+        ],
+        "营业费用（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[6]/w:tc[2]/w:p"
+          }
+        ],
+        "营业费用（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[6]/w:tc[3]/w:p"
+          }
+        ],
+        "营业费用（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[6]/w:tc[4]/w:p"
+          }
+        ],
+        "管理费用（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[7]/w:tc[2]/w:p"
+          }
+        ],
+        "管理费用（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[7]/w:tc[3]/w:p"
+          }
+        ],
+        "管理费用（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[7]/w:tc[4]/w:p"
+          }
+        ],
+        "财务费用（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[8]/w:tc[2]/w:p"
+          }
+        ],
+        "财务费用（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[8]/w:tc[3]/w:p"
+          }
+        ],
+        "财务费用（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[8]/w:tc[4]/w:p"
+          }
+        ],
+        "营业利润（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[9]/w:tc[2]/w:p"
+          }
+        ],
+        "营业利润（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[9]/w:tc[3]/w:p"
+          }
+        ],
+        "营业利润（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[9]/w:tc[4]/w:p"
+          }
+        ],
+        "加：营业外收入（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[10]/w:tc[2]/w:p"
+          }
+        ],
+        "加：营业外收入（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[10]/w:tc[3]/w:p"
+          }
+        ],
+        "加：营业外收入（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[10]/w:tc[4]/w:p"
+          }
+        ],
+        "减：营业外支出（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[11]/w:tc[2]/w:p"
+          }
+        ],
+        "减：营业外支出（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[11]/w:tc[3]/w:p"
+          }
+        ],
+        "减：营业外支出（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[11]/w:tc[4]/w:p"
+          }
+        ],
+        "利润总额（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[12]/w:tc[2]/w:p"
+          }
+        ],
+        "利润总额（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[12]/w:tc[3]/w:p"
+          }
+        ],
+        "利润总额（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[12]/w:tc[4]/w:p"
+          }
+        ],
+        "减：所得税（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[13]/w:tc[2]/w:p"
+          }
+        ],
+        "减：所得税（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[13]/w:tc[3]/w:p"
+          }
+        ],
+        "减：所得税（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[13]/w:tc[4]/w:p"
+          }
+        ],
+        "净利润（上两期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[14]/w:tc[2]/w:p"
+          }
+        ],
+        "净利润（上期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[14]/w:tc[3]/w:p"
+          }
+        ],
+        "净利润（本期）": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[52]/w:tc/w:tbl/w:tr[14]/w:tc[4]/w:p"
+          }
+        ],
+        "资产负债率": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[54]/w:tc[4]/w:p"
+          }
+        ],
+        "流动比率": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[54]/w:tc[6]/w:p"
+          }
+        ],
+        "速动比率": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[54]/w:tc[8]/w:p[2]"
+          }
+        ],
+        "主要财务科目": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[55]/w:tc[3]/w:p[2]"
+          }
+        ],
+        "对销售收入真实性的调查和判断": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[56]/w:tc[3]/w:p"
+          }
+        ],
+        "本次授信用途": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[70]/w:tc[2]/w:p"
+          }
+        ],
+        "第一还款来源评价": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[75]/w:tc/w:p[1]"
+          }
+        ],
+        "需求合理性分析": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[71]/w:tc[2]/w:p"
+          }
+        ],
+        "分析主营业务收入与上年变化及原因": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[66]/w:tc/w:p[2]"
+          }
+        ],
+        "财务经营状况整体评价": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[64]/w:tc/w:p"
+          }
+        ],
+        "主要结算情况工行公账月流入1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[58]/w:tc[4]/w:p"
+          }
+        ],
+        "主要结算情况工行公账月流出1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[58]/w:tc[5]/w:p"
+          }
+        ],
+        "主要结算情况工行公账平均余额1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[58]/w:tc[6]/w:p"
+          }
+        ],
+        "主要结算情况工行公账账户用途1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[58]/w:tc[7]/w:p"
+          }
+        ],
+        "主要结算情况工行公账备注1": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[58]/w:tc[8]/w:p"
+          }
+        ],
+        "主要结算情况农行公账月流入2": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[59]/w:tc[4]/w:p"
+          }
+        ],
+        "主要结算情况农行公账月流出2": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[59]/w:tc[5]/w:p"
+          }
+        ],
+        "主要结算情况农行公账平均余额2": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[59]/w:tc[6]/w:p"
+          }
+        ],
+        "主要结算情况农行公账账户用途2": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[59]/w:tc[7]/w:p"
+          }
+        ],
+        "主要结算情况农行公账备注2": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[59]/w:tc[8]/w:p"
+          }
+        ],
+        "主要结算情况我行公账月流入": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[60]/w:tc[4]/w:p"
+          }
+        ],
+        "主要结算情况我行公账月流出": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[60]/w:tc[5]/w:p"
+          }
+        ],
+        "主要结算情况我行公账平均余额": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[60]/w:tc[6]/w:p"
+          }
+        ],
+        "主要结算情况我行公账账户用途": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[60]/w:tc[7]/w:p"
+          }
+        ],
+        "主要结算情况我行公账备注": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[60]/w:tc[8]/w:p"
+          }
+        ],
+        "主要结算情况第三方支付月流入": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[61]/w:tc[4]/w:p"
+          }
+        ],
+        "主要结算情况第三方支付月流出": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[61]/w:tc[5]/w:p"
+          }
+        ],
+        "主要结算情况第三方支付平均余额": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[61]/w:tc[6]/w:p"
+          }
+        ],
+        "主要结算情况第三方支付账户用途": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[61]/w:tc[7]/w:p"
+          }
+        ],
+        "主要结算情况第三方支付备注": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[61]/w:tc[8]/w:p"
+          }
+        ],
+        "主要结算情况其他月流入": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[62]/w:tc[4]/w:p"
+          }
+        ],
+        "主要结算情况其他月流出": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[62]/w:tc[5]/w:p"
+          }
+        ],
+        "主要结算情况其他平均余额5": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[62]/w:tc[6]/w:p"
+          }
+        ],
+        "主要结算情况其他账户用途": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[62]/w:tc[7]/w:p"
+          }
+        ],
+        "主要结算情况其他备注": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[62]/w:tc[8]/w:p"
+          }
+        ],
+        "最高额授信额度测算": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[68]/w:tc[2]/w:p"
+          }
+        ],
+        "资金需求测算": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[69]/w:tc[2]/w:p"
+          }
+        ],
+        "风险分析": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[79]/w:tc[2]/w:p"
+          }
+        ],
+        "风险防控措施": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[80]/w:tc[2]/w:p"
+          }
+        ],
+        "授信金额": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[82]/w:tc[2]/w:p"
+          }
+        ],
+        "授信结论期限": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[82]/w:tc[4]/w:p"
+          }
+        ],
+        "授信结论利率": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[82]/w:tc[6]/w:p"
+          }
+        ],
+        "授信结论担保方式": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[82]/w:tc[8]/w:p"
+          }
+        ],
+        "还款方式": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[82]/w:tc[10]/w:p"
+          }
+        ],
+        "详细用信条件": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[83]/w:tc/w:p[2]"
+          }
+        ],
+        "经营证照": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[7]/w:tc[2]/w:p"
+          }
+        ],
+        "特殊证照": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[7]/w:tc[4]/w:p"
+          }
+        ],
+        "主要股东6": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[12]/w:tc[8]/w:p"
+          }
+        ],
+        "股权比例6": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[13]/w:tc[8]/w:p"
+          }
+        ],
+        "期限_借款人申请": [
+          {
+            "part": "word/document.xml",
+            "xpath": "/w:document/w:body/w:tbl/w:tr[3]/w:tc[6]/w:p"
+          }
+        ]
+      }
+    }
+  }
+}

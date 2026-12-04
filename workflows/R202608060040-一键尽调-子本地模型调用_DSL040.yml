@@ -1,0 +1,363 @@
+{
+  "app": {
+    "description": "负责人：需求研发团队；功能：本地Dify通过本机Ollama(qwen3:4b)执行尽调材料分类与抽取，与内网Dify子工作流保持完全一致契约；输入：trace_id/system_prompt/user_prompt；输出：result_json/parse_status/trace_id。",
+    "icon": "🔎",
+    "icon_background": "#E0F2FE",
+    "mode": "workflow",
+    "name": "R202608060040-一键尽调报告生成智能体优化-子本地模型调用"
+  },
+  "kind": "app",
+  "version": "0.4.0",
+  "workflow": {
+    "conversation_variables": [],
+    "environment_variables": [],
+    "features": {
+      "file_upload": {
+        "allowed_file_extensions": [],
+        "allowed_file_types": [],
+        "allowed_file_upload_methods": [],
+        "enabled": false,
+        "number_limits": 0
+      },
+      "opening_statement": "",
+      "retriever_resource": {
+        "enabled": false
+      },
+      "sensitive_word_avoidance": {
+        "enabled": false
+      },
+      "speech_to_text": {
+        "enabled": false
+      },
+      "suggested_questions": [],
+      "suggested_questions_after_answer": {
+        "enabled": false
+      },
+      "text_to_speech": {
+        "enabled": false,
+        "language": "",
+        "voice": ""
+      }
+    },
+    "graph": {
+      "edges": [
+        {
+          "id": "202611250101-source-202611250102-target",
+          "source": "202611250101",
+          "target": "202611250102",
+          "sourceHandle": "source",
+          "targetHandle": "target",
+          "type": "custom",
+          "data": {
+            "sourceType": "start",
+            "targetType": "code"
+          },
+          "zIndex": 0
+        },
+        {
+          "id": "202611250102-source-202611250103-target",
+          "source": "202611250102",
+          "target": "202611250103",
+          "sourceHandle": "source",
+          "targetHandle": "target",
+          "type": "custom",
+          "data": {
+            "sourceType": "code",
+            "targetType": "http-request"
+          },
+          "zIndex": 0
+        },
+        {
+          "id": "202611250103-source-202611250104-target",
+          "source": "202611250103",
+          "target": "202611250104",
+          "sourceHandle": "source",
+          "targetHandle": "target",
+          "type": "custom",
+          "data": {
+            "sourceType": "http-request",
+            "targetType": "code"
+          },
+          "zIndex": 0
+        },
+        {
+          "id": "202611250104-source-202611250105-target",
+          "source": "202611250104",
+          "target": "202611250105",
+          "sourceHandle": "source",
+          "targetHandle": "target",
+          "type": "custom",
+          "data": {
+            "sourceType": "code",
+            "targetType": "end"
+          },
+          "zIndex": 0
+        }
+      ],
+      "nodes": [
+        {
+          "id": "202611250101",
+          "type": "custom",
+          "data": {
+            "title": "开始_接收模型请求",
+            "desc": "",
+            "selected": false,
+            "type": "start",
+            "variables": [
+              {
+                "variable": "trace_id",
+                "label": "调用追踪号",
+                "type": "text-input",
+                "required": true,
+                "max_length": 128,
+                "default": "",
+                "options": [],
+                "hint": ""
+              },
+              {
+                "variable": "system_prompt",
+                "label": "系统提示词",
+                "type": "paragraph",
+                "required": true,
+                "max_length": 12000,
+                "default": "",
+                "options": [],
+                "hint": ""
+              },
+              {
+                "variable": "user_prompt",
+                "label": "材料分类或抽取输入",
+                "type": "paragraph",
+                "required": true,
+                "max_length": 48000,
+                "default": "",
+                "options": [],
+                "hint": ""
+              }
+            ]
+          },
+          "position": {
+            "x": 80,
+            "y": 240
+          },
+          "positionAbsolute": {
+            "x": 80,
+            "y": 240
+          },
+          "width": 260,
+          "height": 100,
+          "selected": false,
+          "sourcePosition": "right",
+          "targetPosition": "left"
+        },
+        {
+          "id": "202611250102",
+          "type": "custom",
+          "data": {
+            "title": "代码_构造本机Ollama请求",
+            "desc": "",
+            "selected": false,
+            "type": "code",
+            "code_language": "python3",
+            "code": "import json\n\ndef main(system_prompt: str, user_prompt: str) -> dict:\n    sys_text = str(system_prompt or \"\")\n    if not sys_text.lstrip().startswith(\"/no_think\"):\n        sys_text = \"/no_think\\n\" + sys_text\n    payload = {\n        \"model\": \"qwen3:4b\",\n        \"stream\": False,\n        \"think\": False,\n        \"format\": \"json\",\n        \"options\": {\n            \"temperature\": 0,\n            \"num_ctx\": 12288,\n            \"num_predict\": 2048,\n        },\n        \"messages\": [\n            {\"role\": \"system\", \"content\": sys_text},\n            {\"role\": \"user\", \"content\": str(user_prompt or \"\")},\n        ],\n    }\n    return {\"payload_json\": json.dumps(payload, ensure_ascii=False)}\n",
+            "variables": [
+              {
+                "variable": "system_prompt",
+                "value_selector": [
+                  "202611250101",
+                  "system_prompt"
+                ],
+                "value_type": "string"
+              },
+              {
+                "variable": "user_prompt",
+                "value_selector": [
+                  "202611250101",
+                  "user_prompt"
+                ],
+                "value_type": "string"
+              }
+            ],
+            "outputs": {
+              "payload_json": {
+                "type": "string",
+                "children": null
+              }
+            }
+          },
+          "position": {
+            "x": 400,
+            "y": 240
+          },
+          "positionAbsolute": {
+            "x": 400,
+            "y": 240
+          },
+          "width": 260,
+          "height": 100,
+          "selected": false,
+          "sourcePosition": "right",
+          "targetPosition": "left"
+        },
+        {
+          "id": "202611250103",
+          "type": "custom",
+          "data": {
+            "title": "HTTP_调用本机Ollama_qwen3_4b",
+            "desc": "仅本机回环调用，不出本地机器",
+            "selected": false,
+            "type": "http-request",
+            "method": "post",
+            "url": "http://host.docker.internal:11434/api/chat",
+            "authorization": {
+              "type": "no-auth",
+              "config": null
+            },
+            "headers": "Content-Type:application/json",
+            "params": "",
+            "body": {
+              "type": "raw-text",
+              "data": [
+                {
+                  "id": "body-0",
+                  "key": "",
+                  "type": "text",
+                  "value": "{{#202611250102.payload_json#}}"
+                }
+              ]
+            },
+            "retry_config": {
+              "retry_enabled": true,
+              "max_retries": 2,
+              "retry_interval": 800
+            },
+            "timeout": {
+              "connect": 15,
+              "read": 180,
+              "write": 30
+            },
+            "ssl_verify": false,
+            "variables": []
+          },
+          "position": {
+            "x": 720,
+            "y": 240
+          },
+          "positionAbsolute": {
+            "x": 720,
+            "y": 240
+          },
+          "width": 260,
+          "height": 100,
+          "selected": false,
+          "sourcePosition": "right",
+          "targetPosition": "left"
+        },
+        {
+          "id": "202611250104",
+          "type": "custom",
+          "data": {
+            "title": "代码_清理思考并校验JSON",
+            "desc": "",
+            "selected": false,
+            "type": "code",
+            "code_language": "python3",
+            "code": "import json\nimport re\n\ndef main(body: str, status_code: int) -> dict:\n    if int(status_code or 0) != 200:\n        return {\"result_json\": \"\", \"parse_status\": f\"ollama_http_{status_code}\"}\n    try:\n        resp = json.loads(str(body or \"\"))\n        text = ((resp.get(\"message\") or {}).get(\"content\") or \"\").strip()\n    except Exception:\n        return {\"result_json\": \"\", \"parse_status\": \"ollama_bad_response\"}\n    value = re.sub(r\"<think\\b[^>]*>.*?</think\\s*>\", \"\", text, flags=re.I | re.S).strip()\n    if re.search(r\"</?think\\b\", value, re.I):\n        return {\"result_json\": \"\", \"parse_status\": \"unclosed_think\"}\n    if value.startswith(\"```\"):\n        m = re.fullmatch(r\"```(?:json)?\\s*(.*?)\\s*```\", value, flags=re.I | re.S)\n        if not m:\n            return {\"result_json\": \"\", \"parse_status\": \"invalid_fence\"}\n        value = m.group(1).strip()\n    def pairs(items):\n        d = {}\n        for k, v in items:\n            if k in d:\n                raise ValueError(\"duplicate_key\")\n            d[k] = v\n        return d\n    def nonfinite(_):\n        raise ValueError(\"nonfinite\")\n    try:\n        obj = json.loads(value, object_pairs_hook=pairs, parse_constant=nonfinite)\n    except Exception:\n        return {\"result_json\": \"\", \"parse_status\": \"invalid_json\"}\n    if not isinstance(obj, dict):\n        return {\"result_json\": \"\", \"parse_status\": \"invalid_schema\"}\n    return {\"result_json\": json.dumps(obj, ensure_ascii=False), \"parse_status\": \"ok\"}\n",
+            "variables": [
+              {
+                "variable": "body",
+                "value_selector": [
+                  "202611250103",
+                  "body"
+                ],
+                "value_type": "string"
+              },
+              {
+                "variable": "status_code",
+                "value_selector": [
+                  "202611250103",
+                  "status_code"
+                ],
+                "value_type": "number"
+              }
+            ],
+            "outputs": {
+              "result_json": {
+                "type": "string",
+                "children": null
+              },
+              "parse_status": {
+                "type": "string",
+                "children": null
+              }
+            }
+          },
+          "position": {
+            "x": 1040,
+            "y": 240
+          },
+          "positionAbsolute": {
+            "x": 1040,
+            "y": 240
+          },
+          "width": 260,
+          "height": 100,
+          "selected": false,
+          "sourcePosition": "right",
+          "targetPosition": "left"
+        },
+        {
+          "id": "202611250105",
+          "type": "custom",
+          "data": {
+            "title": "结束_返回模型结果",
+            "desc": "",
+            "selected": false,
+            "type": "end",
+            "outputs": [
+              {
+                "variable": "result_json",
+                "value_selector": [
+                  "202611250104",
+                  "result_json"
+                ]
+              },
+              {
+                "variable": "parse_status",
+                "value_selector": [
+                  "202611250104",
+                  "parse_status"
+                ]
+              },
+              {
+                "variable": "trace_id",
+                "value_selector": [
+                  "202611250101",
+                  "trace_id"
+                ]
+              }
+            ]
+          },
+          "position": {
+            "x": 1360,
+            "y": 240
+          },
+          "positionAbsolute": {
+            "x": 1360,
+            "y": 240
+          },
+          "width": 260,
+          "height": 100,
+          "selected": false,
+          "sourcePosition": "right",
+          "targetPosition": "left"
+        }
+      ],
+      "viewport": {
+        "x": 0,
+        "y": 0,
+        "zoom": 1
+      }
+    }
+  }
+}

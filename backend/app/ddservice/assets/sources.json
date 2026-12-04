@@ -1,0 +1,29 @@
+[
+  {
+    "file": "file_mapping_0_50(1).py",
+    "sha256": "fead0a926f023f9db05650eedc627e4d4918060aa23762421508d6f1cea210ed"
+  },
+  {
+    "file": "file_mapping.py",
+    "sha256": "252483103b20d0c054cb0bb4d51a227308a47ea475d76e81a69b105c908cac7c"
+  },
+  {
+    "file": "file_mapping_200_1000.py",
+    "sha256": "ceb83c2e31bf31f4a53ff9e764ab7d637eb753b30debd0a9c88ac0d0bb79936e"
+  },
+  {
+    "template": "template2",
+    "source": "/Users/a1-6/Desktop/0_50_截图校正版.docx",
+    "sha256": "6055150f184f6664431bf84f46f8781bb51aee434380e3a5342e87811dc9b344"
+  },
+  {
+    "template": "puhui",
+    "source": "/Users/a1-6/Desktop/50_200_截图校正版.docx",
+    "sha256": "e395c02a81941b2965f1b5754930ed939bc19ffa3113ca4b200d959548171958"
+  },
+  {
+    "template": "template3",
+    "source": "/Users/a1-6/Projects/dify-bank/需求任务/2026-09-11_R202608060040_尽调Python内网工具重构设计/2026-09-15_占位符修正/普惠小微流动资金类贷款调查报告表_200_1000_占位符修正版.docx",
+    "sha256": "308bfd321ef7a082e372139471555337ba3b001a54a7e5545f5910948e2906d5"
+  }
+]

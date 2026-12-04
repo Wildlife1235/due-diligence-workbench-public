@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>__FILENAME__ · 原件预览</title>
+  <link rel="stylesheet" href="/api/v2/source-preview/assets/excel.css">
+  <link rel="stylesheet" href="/api/v2/source-preview/assets/preview.css">
+  <script defer src="/api/v2/source-preview/assets/excel.umd.js"></script>
+  <script defer src="/api/v2/source-preview/assets/preview.js"></script>
+</head>
+<body>
+  <header><div class="file"><span class="icon" aria-hidden="true">X</span><div><h1>__FILENAME__</h1><p>原始材料 · 只读预览</p></div></div><a id="download" class="download">下载原文件</a></header>
+  <div class="formula"><span id="address">A1</span><span class="fx">fx</span><span id="value">点击单元格查看完整内容</span></div>
+  <main id="excel" aria-label="Excel 工作簿预览"></main>
+  <footer><span id="status" role="status">正在读取本地工作簿…</span><span>只读 · 本地资源</span></footer>
+  <div id="error" role="alert" hidden>工作簿未能打开。请确认预览服务正在运行，或点击右上角下载原文件。</div>
+</body>
+</html>
